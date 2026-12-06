@@ -1,14 +1,14 @@
 # Kinh tế vĩ mô 2027–2028: Thế giới và Việt Nam
 ### So sánh trước (2019–2025), năm bản lề (2026) và triển vọng (2027–2028)
 
-> **Ngày lập:** 06/12/2026 · **Vai trò:** researcher fullstack (vĩ mô – thị trường – chính sách)
+> **Ngày lập:** 06/12/2026 · **Vai trò:** researcher fullstack (vĩ mô – thị trường – chính sách)\
 > **Lưu ý về phương pháp:** 2027–2028 là **tương lai**. Mọi con số cho giai đoạn này là **dự báo** của tổ chức quốc tế, ngân hàng, hoặc là **nhận định riêng của báo cáo** (ghi rõ "[NĐ]"). Số liệu 2026 là ước tính/số liệu sơ bộ đến tháng 11/2026. Số liệu lịch sử 2019–2024 lấy từ IMF/TCTK và có thể lệch nhẹ do điều chỉnh. Những điểm nguồn mâu thuẫn được đánh dấu ⚠️.
 
 ---
 
 ## 1. Tóm tắt điều hành
 
-1. **Thế giới bước vào 2027 trong trạng thái "chống chịu nhưng hết đệm".** Sau cú sốc năng lượng 2026 (xung đột Trung Đông từ cuối tháng 2/2026, eo Hormuz gián đoạn, Brent vượt 106 USD/thùng tháng 3), tăng trưởng toàn cầu 2026 chỉ ~3,1–3,2%. IMF dự báo **3,4% cho 2027**; OECD dự báo **3,3% cho cả 2027 và 2028** — tức là *ổn định ở mức thấp hơn trung bình trước COVID (~3,6–3,8%)*.
+1. **Thế giới bước vào 2027 trong trạng thái "chống chịu nhưng hết đệm".** Sau cú sốc năng lượng 2026 (xung đột Trung Đông từ cuối tháng 2/2026, eo Hormuz gián đoạn, Brent vượt 106 USD/thùng tháng 3), tăng trưởng toàn cầu 2026 chỉ ~3,1–3,2%. IMF dự báo **3,4% cho 2027**; OECD dự báo **3,3% cho cả 2027 và 2028** — tức là ổn định ở mức thấp hơn trung bình trước COVID (~3,6–3,8%).
 2. **Lạm phát toàn cầu lại là chủ đề chính.** Lạm phát thế giới 2026 ~4,7% (IMF), hạ về ~4,1% năm 2027. Fed đã **quay lại tăng lãi suất** năm 2026 (lên 3,75–4,00% vào tháng 9) — trái ngược hẳn chu kỳ cắt giảm 2024–2025. Lãi suất "cao lâu hơn" kéo dài sang 2027; cắt giảm có ý nghĩa nhiều khả năng chỉ đến cuối 2027–2028.
 3. **Rủi ro lớn nhất 2027–2028 không phải suy thoái cổ điển, mà là "ba cú sốc chồng nhau":** (i) năng lượng/địa chính trị, (ii) điều chỉnh mạnh cổ phiếu AI (S&P 500 đã vào vùng điều chỉnh cuối 2026), (iii) nợ công cao (~94% GDP toàn cầu năm 2025, hướng tới ~100% cuối thập kỷ). Kịch bản xấu của OECD: tăng trưởng toàn cầu thấp hơn ~0,7 điểm % năm 2027.
 4. **Việt Nam là ngoại lệ tăng trưởng.** 2025 tăng 8,02%; 9 tháng 2026 tăng 9,01% (Q3: 9,95%); xuất khẩu 11 tháng 2026 +31% nhờ chu kỳ điện tử/AI; FDI giải ngân cao nhất 5 năm. Quốc hội đặt mục tiêu **≥10% cho 2027**, GDP/người ~6.100 USD, CPI ~4,5%.
