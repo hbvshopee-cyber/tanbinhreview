@@ -208,7 +208,7 @@ Da thuộc / vải kỹ thuật / đế cao su-EVA / keo-hóa chất (60–70% n
 1. **Xe điện ăn mòn nhóm tiêu hao của động cơ xăng.** Xe điện không cần nhớt máy, lọc gió, bugi, piston, côn, bộ chế hòa khí hay phun xăng, và với động cơ đặt trong bánh thì không cần cả xích–nhông. Những món này chiếm ước khoảng 40–50% chi tiêu bảo dưỡng của xe xăng [NĐ].
    - Xe điện chiếm khoảng 28% doanh số mới. Nếu tỷ lệ này đạt 33–38% năm 2027–2028, xe điện sẽ chiếm khoảng 10–13% số xe lưu hành vào cuối 2028 [NĐ].
    - Nhóm tiêu hao xăng vì thế tăng chậm dần, khoảng +1–2%/năm, rồi đi ngang sau 2028.
-2. **Chính sách đô thị.** Hà Nội có lộ trình hạn chế xe máy xăng trong Vành đai 1 (Chỉ thị 20/CT-TTg, năm 2025) ⚠️, mức độ thực thi cần theo dõi. TP.HCM đang đề xuất các vùng phát thải thấp. Nhu cầu chuyển đổi tập trung ở hai đô thị lớn; nông thôn vẫn dùng xe xăng lâu dài, nên cầu phụ tùng xăng ở tỉnh vẫn bền.
+2. **Chính sách đô thị.** Hà Nội thí điểm vùng phát thải thấp từ 1/7/2026 đến 31/12/2027, hạn chế xe máy xăng theo khung giờ ở một số khu vực trong Vành đai 1. Lệnh cấm xe không đạt chuẩn trong Vành đai 1 được dời sang 1/1/2028, mở rộng ra Vành đai 2 từ 2028 và Vành đai 3 vào 2030 ⚠️ (đính chính 07/12/2026; xem báo cáo bán lẻ nội địa). TP.HCM đang đề xuất các vùng phát thải thấp. Nhu cầu chuyển đổi tập trung ở hai đô thị lớn; nông thôn vẫn dùng xe xăng lâu dài, nên cầu phụ tùng xăng ở tỉnh vẫn bền.
 3. **Chính thức hóa và chống hàng giả.** Hộ kinh doanh đã bỏ thuế khoán, buộc dùng hóa đơn điện tử, cộng với Luật Thương mại điện tử 2025. Hai điều này thu hẹp chênh lệch giá giữa hàng trôi nổi và hàng chính hãng. Nhà phân phối có thương hiệu và chuỗi sửa xe chuẩn hóa (mô hình franchise) có lợi.
 
 ### 5.4. Cơ hội và rủi ro [NĐ]
@@ -468,7 +468,7 @@ Da thuộc / vải kỹ thuật / đế cao su-EVA / keo-hóa chất (60–70% n
 | Da giày, dệt may | Đơn hàng quý I/2027 của Nike, Adidas; PMI ngành; số lao động mất việc | Hàng quý |
 | Điện tử | Giá DRAM, NAND; capex AI của các hãng lớn | Hàng tháng |
 | Ô tô, phụ tùng | Doanh số VAMA, sản lượng lắp ráp; nhập khẩu linh kiện | Hàng tháng |
-| Xe máy | Tỷ lệ xe điện trong doanh số mới; thực thi hạn chế xe xăng ở Hà Nội | Hàng quý |
+| Xe máy | Tỷ lệ xe điện trong doanh số mới; kết quả thí điểm vùng phát thải thấp ở Hà Nội; mốc cấm trong Vành đai 1 (1/1/2028) | Hàng quý |
 | Thép | Kết luận chống bán phá giá của Mỹ với tôn mạ; giá HRC | Cuối 2026 – 2027 |
 | Heo | Giá heo hơi; tình hình dịch tả heo châu Phi | Hàng tuần |
 | Bia | Sản lượng sau đợt tăng thuế 1/1/2027 | Quý I/2027 |
