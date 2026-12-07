@@ -1,7 +1,7 @@
 # Kinh tế vĩ mô 2027–2028: Thế giới và Việt Nam
 ### So sánh trước (2019–2025), năm bản lề (2026) và triển vọng (2027–2028)
 
-> **Ngày lập:** 06/12/2026 · **Vai trò:** researcher fullstack (vĩ mô – thị trường – chính sách)\
+> **Ngày lập:** 06/12/2026 (cập nhật 07/12/2026: thêm chương AI) · **Vai trò:** researcher fullstack (vĩ mô – thị trường – chính sách)\
 > **Lưu ý về phương pháp:** 2027–2028 là **tương lai**. Mọi con số cho giai đoạn này là **dự báo** của tổ chức quốc tế, ngân hàng, hoặc là **nhận định riêng của báo cáo** (ghi rõ "[NĐ]"). Số liệu 2026 là ước tính/số liệu sơ bộ đến tháng 11/2026. Số liệu lịch sử 2019–2024 lấy từ IMF/TCTK và có thể lệch nhẹ do điều chỉnh. Những điểm nguồn mâu thuẫn được đánh dấu ⚠️.
 
 ---
@@ -20,6 +20,7 @@
    - **Thanh khoản:** USD đắt (DXY đỉnh 19 tháng), khối ngoại bán ròng kỷ lục ~129–133 nghìn tỷ đồng; ngân hàng LDR sát trần, nợ nhóm 2 tăng lên 1,56%, bao phủ nợ xấu xuống 75% (thấp nhất 5 năm).
    - **Việc làm:** thất nghiệp VN thấp (2,22%) nhưng thanh niên 9,07%, phi chính thức ~60%; thu nhập thực +~5%. Mỹ bắt đầu mất việc làm (NFP T11: −6.000).
    - **Ngành:** điện tử – máy tính dẫn dắt (XK +83,9%); dệt may chững (+2,6%); đầu tư công, năng lượng, du lịch là trụ cột nội địa; BĐS điều chỉnh 2027.
+8. **AI – biến số quyết định 2027 (xem mục 6):** capex của các hyperscaler dự báo **~1.270–1.300 tỷ USD năm 2027 (+58%)**, phần lớn tài trợ bằng nợ (hyperscaler chiếm ~10% phát hành trái phiếu hạng đầu tư toàn cầu 2026, từ <1% năm 2024); doanh thu AI thuần mới bằng ~10% capex. IMF cảnh báo điều chỉnh AI có thể lan sang tín dụng. AI góp 0,1–1,3 điểm % vào GDP Mỹ 2026 (tùy cách tính), nhưng năng suất chưa hiện rõ. Việt Nam là "công xưởng phần cứng AI" (XK liên quan AI ~32% GDP) → nếu chu kỳ AI chậm lại, GDP 2027 có thể thấp hơn kịch bản cơ sở **0,8–3 điểm %**.
 
 ---
 
@@ -432,9 +433,251 @@
 | Lợi thế cạnh tranh | Lao động giá rẻ, FTA | Hạ tầng, điện, nhân lực kỹ thuật, thể chế |
 | Rủi ro ngành chủ đạo | Đơn hàng, giá nguyên liệu | **Thuế quan Mỹ (301/232), chu kỳ AI, thiếu điện** |
 
+## 6. Tác động của AI tới thị trường (2026 → 2027–2028)
+
+> **Câu hỏi trung tâm:** AI là *cú sốc năng suất* (giống điện khí hóa, Internet) hay *chu kỳ đầu tư quá đà* (giống bong bóng dot-com 2000, cáp quang 2001)? Câu trả lời cho 2027–2028 có thể là **cả hai cùng lúc**: đầu tư thực đang tạo ra tăng trưởng và đơn hàng thật, nhưng định giá, cách tài trợ bằng nợ và khoảng cách doanh thu – chi phí đầu tư đang tạo ra rủi ro tài chính.
+
+### 6.1. Khung phân tích: sáu kênh tác động
+
+| Kênh | Cơ chế | Tác động 2026 | Hướng 2027–2028 [NĐ] |
+|---|---|---|---|
+| **1. Đầu tư (capex)** | Hyperscaler xây trung tâm dữ liệu, mua chip, điện | Rất lớn – động lực chính của GDP Mỹ | Tăng tiếp năm 2027, **đỉnh dòng tiền âm**; 2028 có thể chững |
+| **2. Thị trường tài chính** | Định giá, tập trung vốn hóa, phát hành nợ | Cổ phiếu AI dẫn dắt rồi điều chỉnh; nợ tăng nhanh | **Rủi ro lớn nhất** – điều chỉnh có thể lan sang tín dụng |
+| **3. Năng suất & tăng trưởng** | Ứng dụng AI vào doanh nghiệp | Dùng rộng, lợi nhuận chưa rõ | Bắt đầu thấy ở một số ngành; tác động vĩ mô còn nhỏ đến 2028 |
+| **4. Lao động** | Thay thế/bổ trợ công việc | Siết tuyển dụng cấp đầu vào | Rõ hơn ở việc văn phòng, CNTT, dịch vụ khách hàng |
+| **5. Giá cả** | Chip nhớ, điện ↑; phần mềm, dịch vụ ↓ | Gây lạm phát phần cứng & điện | Trung tính 2027 → giảm phát nhẹ từ 2028 |
+| **6. Năng lượng & hạ tầng** | Nhu cầu điện, lưới, nước, đất | Nhu cầu điện trung tâm dữ liệu tăng mạnh | Điện trở thành **nút thắt** quyết định tốc độ AI |
+
 ---
 
-## 6. Các kênh truyền dẫn Thế giới → Việt Nam (2027–2028)
+### 6.2. Kênh đầu tư: con số lớn nhất của chu kỳ
+
+| Chỉ báo | Số liệu | Nguồn |
+|---|---|---|
+| Capex 5 hyperscaler lớn nhất năm 2027 | **~1.270 tỷ USD (+58%)** | JPMorgan |
+| Capex 6 hyperscaler năm 2027 (gồm Oracle) | ~1.300 tỷ USD | S&P Global |
+| Capex 4 hãng (Microsoft, Alphabet, Amazon, Meta) | 730 tỷ USD (2026, theo hướng dẫn) → ~935 tỷ (2027, đồng thuận) | Đồng thuận phân tích |
+| Riêng Alphabet | ~203 tỷ (2026) → ~353 tỷ USD (2027) | JPMorgan |
+| Khoảng trống tài trợ 2027–2028 | **~595 tỷ USD** | JPMorgan |
+| Dòng tiền tự do 2027 | Chỉ **Microsoft** được dự báo còn dương | S&P Global |
+| Đầu tư AI của Mỹ năm 2026 | ~600 tỷ USD (~2% GDP; >10% đầu tư cố định DN) | Ước tính tổng hợp |
+| Doanh thu bán dẫn toàn cầu 2027 | ~1.910–1.940 tỷ USD (+~27%) | WSTS, Gartner |
+
+**Đọc vị chuyên gia:**
+- Lần đầu tiên, các hyperscaler **chi đầu tư vượt dòng tiền hoạt động** và phải vay nợ, phát hành cổ phiếu, ngừng mua lại cổ phiếu (JPMorgan mô hình hóa Meta huy động ~103 tỷ USD vốn cổ phần và ~65 tỷ USD nợ trong 2026–2027). Đây là điểm khác căn bản so với giai đoạn 2023–2025, khi AI được tài trợ bằng tiền mặt sẵn có.
+- **2027 là "năm lớn và lạ" của capex AI** (cách gọi của JPMorgan): chi tiêu đạt đỉnh, dòng tiền âm sâu nhất, trong khi doanh thu AI vẫn đang phải chứng minh.
+- Nút thắt hiện nay là **vật lý** (chip nhớ HBM, thiết bị điện, kết nối lưới), không phải nhu cầu. Microsoft nói nhu cầu vẫn vượt nguồn cung.
+
+**Khoảng cách doanh thu – đầu tư:**
+
+| | Giá trị |
+|---|---|
+| Doanh thu năm hóa (run-rate) OpenAI + Anthropic | ~30 tỷ USD (đầu 2026) → **khoảng 105 tỷ USD** (cuối hè 2026) |
+| OpenAI ARR (9/2026) | ~70 tỷ USD |
+| Capex hyperscaler 2027 | ~1.270–1.300 tỷ USD |
+| Tỷ lệ doanh thu AI thuần / capex | **~10%** |
+
+⚠️ Doanh thu run-rate không phải doanh thu đã ghi nhận; Anthropic và OpenAI ghi nhận doanh thu qua đối tác đám mây theo cách khác nhau.
+
+**Nhận định [NĐ]:** Doanh thu của các phòng thí nghiệm AI tăng ~3,5 lần trong 8 tháng là tốc độ chưa từng có, nhưng **khoảng cách 1:10 so với capex** nghĩa là thị trường đang đặt cược vào doanh thu tương lai. Nếu doanh thu tiếp tục tăng gấp 2–3 lần mỗi năm, khoảng cách thu hẹp đáng kể vào 2028; nếu tăng trưởng chậm lại, áp lực cắt capex sẽ xuất hiện ngay trong 2027.
+
+---
+
+### 6.3. Kênh thị trường tài chính: tập trung, đòn bẩy và lây lan
+
+| Chỉ báo | Số liệu (cuối 2026) | So sánh |
+|---|---|---|
+| Tỷ trọng 10 cổ phiếu lớn nhất S&P 500 | **~39–41%** | Gấp ~2 lần năm 2015; cao hơn đỉnh dot-com |
+| Tỷ trọng "Magnificent Seven" | ~33,7% (T11/2026) | — |
+| 11 công ty trung tâm chi tiêu AI | ~29% S&P 500 | — |
+| Phát hành trái phiếu hạng đầu tư của hyperscaler | **~10% tổng phát hành toàn cầu năm 2026** | <1% năm 2024 |
+| Sự kiện bán tháo | T2/2026 "SaaSpocalypse": ~285 tỷ USD vốn hóa phần mềm bốc hơi trong 1 phiên; chỉ số Nifty IT (Ấn Độ) −6%/ngày; T10 và T11–12/2026: S&P 500 vào vùng điều chỉnh, Nasdaq mất ~2.500 tỷ USD trong một đợt | — |
+
+**Cảnh báo của IMF (GFSR 10/2026):**
+- Định giá công ty AI tăng mạnh cùng nợ tăng nhanh làm **gia tăng tổn thương trong toàn hệ thống tài chính**.
+- Đầu tư AI ngày càng **được tài trợ bằng nợ**; một cú giảm chi tiêu AI có thể kích hoạt điều chỉnh rộng hơn.
+- **Kênh lây lan:** khi một doanh nghiệp được tài trợ gặp khó, kỳ vọng doanh thu và định giá giảm sẽ làm giảm giá trị các khoản nợ liên quan → căng thẳng lan ra ngoài ngành AI. IMF cũng khuyến nghị xử lý rủi ro **tín dụng tư nhân (private credit)**.
+- **Tài trợ vòng tròn:** hyperscaler góp vốn/cho vay các công ty AI, đồng thời nhận hợp đồng thuê năng lực tính toán nhiều năm từ chính các công ty đó ⚠️ (theo báo chí, chưa đối chiếu trực tiếp văn bản IMF).
+
+**So sánh với bong bóng dot-com [NĐ]:**
+
+| Tiêu chí | Dot-com (1999–2000) | AI (2026–2027) | Đánh giá |
+|---|---|---|---|
+| Doanh nghiệp dẫn dắt | Nhiều công ty chưa có lợi nhuận | Tập đoàn lợi nhuận khổng lồ | AI **lành mạnh hơn** |
+| Định giá | P/E Nasdaq >100 | P/E dự phóng của một số hãng chip 15–25; nhóm top 20 cao hơn trung bình lịch sử | AI **thấp hơn** dot-com |
+| Nguồn tài trợ | Cổ phiếu IPO | Ban đầu tiền mặt → nay **nợ + private credit** | **Xấu đi** nhanh |
+| Mức tập trung chỉ số | Cao | **Cao hơn** | Rủi ro hệ thống chỉ số |
+| Doanh thu từ sản phẩm | Rất ít | Có thật, tăng rất nhanh, nhưng ~10% capex | Trung bình |
+| Tài sản để lại | Cáp quang dư thừa | Trung tâm dữ liệu, lưới điện, chip | Có giá trị dài hạn kể cả khi điều chỉnh |
+
+**Kết luận:** Khả năng cao 2027 không phải "vỡ bong bóng" kiểu 2000, nhưng là **giai đoạn điều chỉnh định giá + phân hóa mạnh**: người thắng (hạ tầng, chip, điện, nền tảng có doanh thu) và người thua (phần mềm/dịch vụ bị AI thay thế, công ty vay nợ nhiều để xây năng lực).
+
+---
+
+### 6.4. Kênh tăng trưởng & năng suất: lớn trong đầu tư, nhỏ trong năng suất
+
+**Đóng góp của AI vào tăng trưởng GDP Mỹ 2026 – các ước tính phân tán mạnh:**
+
+| Tổ chức | Ước tính | Ghi chú |
+|---|---|---|
+| Apollo (T. Slok) | ~1,3 điểm % (Q4/2025–Q3/2026), ~65% tăng trưởng tích lũy | Không trừ nhập khẩu |
+| Morgan Stanley | ~0,9 điểm % (Q3/2026) | — |
+| ING | ~1/3 tăng trưởng 2026 (~0,8 điểm %) | — |
+| Nationwide | ~0,6 điểm % (gồm lan tỏa) | — |
+| J.P. Morgan | ~0,47 điểm % (đến giữa 2026) | — |
+| Goldman Sachs | **~0,1 điểm %** | Trừ nhập khẩu thiết bị, lạm phát, chèn lấn đầu tư khác |
+
+**Vì sao chênh lệch lớn?** Phần lớn chip, máy chủ được **nhập khẩu** (từ Đài Loan, Hàn Quốc, Việt Nam, Mexico) → đầu tư AI của Mỹ làm tăng GDP của **nước xuất khẩu** nhiều hơn là GDP Mỹ. Đây chính là kênh giúp Việt Nam tăng trưởng ~9% năm 2026.
+
+**Năng suất – chưa hiện rõ trong số liệu vĩ mô:**
+
+| Khảo sát | Kết quả |
+|---|---|
+| McKinsey (2026) | ~88% doanh nghiệp dùng AI ở ít nhất 1 chức năng; 44% đang mở rộng toàn doanh nghiệp; nhưng chỉ **37%** thấy tác động lên EBIT (không đổi so với năm trước); ~80% người dùng thấy năng suất cá nhân tăng |
+| Deloitte | Tỷ lệ lao động được cấp công cụ AI tăng từ <40% lên ~60% trong 1 năm; 23% công ty dùng AI tác tử (agentic) ở mức vừa phải trở lên |
+| Gartner | Chỉ **22%** mở rộng AI thành công trên nhiều đơn vị |
+| Khảo sát NBER (lãnh đạo DN) | ~90% doanh nghiệp: AI chưa tác động đáng kể đến việc làm hay năng suất trong 3 năm qua |
+
+**Nhận định [NĐ] – "đường cong chữ J" năng suất:** Giống điện khí hóa và máy tính, giai đoạn đầu doanh nghiệp phải chi cho đầu tư, đào tạo, tái thiết kế quy trình nên năng suất đo được **thấp hơn** trước khi tăng. Dự báo:
+- **2027:** năng suất vĩ mô tăng thêm **0,1–0,3 điểm %/năm** ở Mỹ; rõ ở lập trình, chăm sóc khách hàng, pháp lý, tài chính.
+- **2028:** 0,3–0,6 điểm % nếu AI tác tử được triển khai rộng; định giá thị trường hiện đang ngầm giả định ~3,5%/năm — **cao hơn nhiều** so với khả năng thực tế → nguồn gốc rủi ro định giá.
+
+---
+
+### 6.5. Kênh giá cả: AI vừa gây lạm phát, vừa gây giảm phát
+
+| Lực | Bằng chứng | Chiều |
+|---|---|---|
+| **Chip nhớ** | Giá DRAM giao ngay có lúc tăng ~700% trong 1 năm; Nomura dự báo DRAM +90%, NAND +60% riêng Q1/2026; nhà sản xuất dồn công suất cho HBM | ↑ Lạm phát |
+| **Điện tử tiêu dùng** | Dell, Xiaomi tăng giá; giá thiết bị có thể tăng tới 20%; IDC dự báo thị trường PC giảm 4,9–8,9%; cung chip nhớ chỉ bình thường lại khoảng **2027–2028** | ↑ Lạm phát, ↓ sản lượng |
+| **Điện & lưới** | Đầu tư lưới cần tăng ~50% (từ ~400 tỷ USD/năm); IEA chưa thấy liên hệ rõ giữa trung tâm dữ liệu và giá điện, nhưng cảnh báo rủi ro khả năng chi trả | ↑ (cục bộ) |
+| **Dịch vụ CNTT, phần mềm** | Khách hàng ép giá 10–20% khi gia hạn hợp đồng dịch vụ CNTT (ICICI Securities); AI rút ngắn thời gian dự án chuyển đổi | ↓ Giảm phát |
+| **Dịch vụ tri thức** (dịch thuật, nội dung, hỗ trợ khách hàng) | Chi phí biên giảm mạnh | ↓ Giảm phát |
+
+**Kết luận [NĐ]:** Ngắn hạn (2026–2027), AI **gây lạm phát** ở hàng hóa (chip, thiết bị, điện) — cộng hưởng với cú sốc dầu, góp phần giải thích vì sao Fed phải tăng lãi suất. Trung hạn (2028+), AI **gây giảm phát** ở dịch vụ, giúp lạm phát lõi hạ. Với Việt Nam, giá chip nhớ cao làm **tăng kim ngạch xuất khẩu** (giá trị) nhưng tăng chi phí cho doanh nghiệp lắp ráp điện thoại, PC.
+
+---
+
+### 6.6. Kênh lao động: "không mất việc hàng loạt, nhưng mất bậc thang đầu tiên"
+
+**Thế giới (chủ yếu Mỹ):**
+- Đại học Stanford: việc làm **kỹ sư phần mềm cấp đầu vào giảm gần 20%** từ 2022; các nghề cấp đầu vào khác có mức phơi nhiễm AI cao (dịch vụ khách hàng, kế toán) giảm ~13%. Lao động 22–25 tuổi trong nghề phơi nhiễm cao thấp hơn ~19% so với nhóm đối chứng.
+- Thất nghiệp sinh viên mới tốt nghiệp ~7,3% (hè 2026), nhưng chưa chứng minh được nguyên nhân chính là AI (nghiên cứu UCLA/NBER).
+- Một số thống kê cho rằng AI là lý do của ~26% số vụ cắt giảm nhân sự tại Mỹ trong T4/2026 ⚠️ (chưa đối chiếu được nguồn gốc).
+- ILO: tác động của AI lên việc làm thanh niên "chưa rõ nhưng tiềm năng đủ lớn để cần theo dõi sát".
+
+**Việt Nam:**
+
+| Chỉ báo | Số liệu |
+|---|---|
+| Việc làm có phơi nhiễm AI tạo sinh (ILO, 4/2026) | **20,8% (~11,5 triệu lao động)**; chỉ **1,8%** thuộc nhóm phơi nhiễm cao nhất |
+| Người lao động dùng AI tạo sinh hằng ngày (PwC) | **38%** (trung bình toàn cầu 14%) |
+| Lao động dùng AI thường xuyên (ManpowerGroup) | ~45% |
+| Mức độ lạc quan | Lực lượng lao động lạc quan nhất Đông Nam Á về AI (ADP) |
+
+**Đọc vị chuyên gia:** Việt Nam có cơ cấu lao động **ít phơi nhiễm** hơn Mỹ (nhiều lao động nông nghiệp, sản xuất, phi chính thức), nên tác động thay thế trực tiếp nhỏ hơn. Nhóm rủi ro cao tập trung ở: **gia công phần mềm cấp thấp, BPO/trung tâm cuộc gọi, kế toán – hành chính, dịch thuật, thiết kế nội dung, nhân viên văn phòng ngân hàng**. Đây lại chính là nhóm việc làm trình độ cao, lương khá của khu vực đô thị → rủi ro với tầng lớp trung lưu trẻ, cộng hưởng với tỷ lệ thất nghiệp thanh niên 9,07%.
+
+**Dự báo [NĐ] 2027–2028:**
+- Không có cú sốc thất nghiệp diện rộng ở Việt Nam do AI.
+- Tuyển dụng **cấp đầu vào** trong CNTT, tài chính, BPO chậm lại rõ rệt; nhu cầu tăng mạnh với kỹ sư AI/dữ liệu, kỹ thuật viên bán dẫn, kỹ sư điện – trung tâm dữ liệu.
+- **Chênh lệch lương** giữa lao động có kỹ năng AI và không có kỹ năng AI mở rộng.
+
+---
+
+### 6.7. Kênh năng lượng & hạ tầng: điện là nút thắt
+
+| Chỉ báo | Số liệu |
+|---|---|
+| Tiêu thụ điện của trung tâm dữ liệu năm 2025 | **+17%** (IEA) |
+| Dự báo đến 2030 | Gấp đôi; riêng phần AI có thể gấp ba |
+| Nhu cầu điện toàn cầu | +3,6% (2026), **+3,8% (2027)** |
+| Đầu tư lưới cần thiết | Tăng ~50% so với ~400 tỷ USD/năm hiện nay |
+| Phản ứng chính sách ở Mỹ | Số lệnh tạm dừng dự án trung tâm dữ liệu cấp bang 7 tháng đầu 2026 gấp ~5 lần cả năm 2025 (lo ngại đất, nước, giá điện) |
+| Giải pháp tạm thời | Nhà máy điện khí tại chỗ khi không kết nối được lưới |
+
+**Hàm ý:** Đến 2027–2028, **nơi có điện ổn định, giá hợp lý, kết nối nhanh** sẽ hút đầu tư AI. Đây vừa là cơ hội (nếu Việt Nam giải được bài toán điện) vừa là rủi ro (nếu thiếu điện, dự án trung tâm dữ liệu và bán dẫn sẽ chọn Malaysia, Thái Lan, Ấn Độ).
+
+---
+
+### 6.8. Bản đồ ngành thắng – thua do AI (toàn cầu)
+
+| Nhóm | Ngành | Lý do | Rủi ro 2027–2028 |
+|---|---|---|---|
+| **Thắng rõ** | Chip AI, **chip nhớ (HBM, DRAM)**, đóng gói tiên tiến | Cung thiếu, giá tăng, HBM 2027 được cho là đã kín đơn | Chu kỳ chip nhớ đảo chiều khi cung bắt kịp (~2027–2028) |
+| | Thiết bị điện, lưới, làm mát, điện hạt nhân/khí | Điện là nút thắt | Trì hoãn dự án nếu capex bị cắt |
+| | Xây dựng & bất động sản trung tâm dữ liệu | Nhu cầu thuê vượt cung | Dư cung nếu AI điều chỉnh |
+| | Đám mây có doanh thu AI | Biên lợi nhuận quy mô | Khấu hao tăng mạnh, dòng tiền âm |
+| **Phân hóa** | Ngân hàng, bảo hiểm, pháp lý, y tế | Giảm chi phí vận hành | Chi phí đầu tư, rủi ro mô hình |
+| | Lắp ráp điện tử, máy chủ (ODM) | Đơn hàng máy chủ AI tăng | Biên lợi nhuận mỏng, thuế quan |
+| **Thua / chịu áp lực** | Phần mềm SaaS tính phí theo người dùng | AI tác tử thay thế chỗ ngồi, ép giá | Định giá lại tiếp |
+| | Dịch vụ CNTT, gia công (Ấn Độ, Đông Âu, Việt Nam) | Ép giá 10–20% khi gia hạn | Chuyển mô hình từ "bán giờ công" sang "bán kết quả" |
+| | BPO, trung tâm cuộc gọi | Tự động hóa hội thoại | Giảm nhân sự |
+| | Điện tử tiêu dùng (PC, điện thoại phổ thông) | Chi phí chip nhớ tăng | Sản lượng giảm 2026–2027 |
+
+---
+
+### 6.9. Việt Nam trong chu kỳ AI: hưởng lợi lớn, phơi nhiễm cũng lớn
+
+**Việt Nam đang là "công xưởng phần cứng AI" của châu Á:**
+
+| Chỉ báo | Số liệu |
+|---|---|
+| Xuất khẩu máy tính, điện tử, linh kiện 11T/2026 | **178,4 tỷ USD (+83,9%)** – ~32% tổng xuất khẩu |
+| Xuất khẩu liên quan AI / GDP (World Bank) | **~20% (2023) → ~32% (2025)** |
+| Foxconn | Mục tiêu nhân đôi doanh thu tại Việt Nam lên ~20 tỷ USD năm 2026 nhờ máy chủ AI (khách hàng: Amazon, Google, Oracle); ~20 dự án, ~4 tỷ USD vốn tại Bắc Ninh mới |
+| Samsung Electro-Mechanics | Kế hoạch đầu tư ~1,84 tỷ USD mở rộng sản xuất đế bán dẫn FCBGA cho máy chủ AI |
+| Trung tâm dữ liệu | Ước tính >7 tỷ USD đầu tư được công bố năm 2026 ⚠️ (nguồn blog, cần xác minh); Viettel: Hòa Lạc 2 với GPU Nvidia H200 (6/2026), kế hoạch 5 trung tâm mới, tổng 350 MW giai đoạn 2026–2030 |
+| AI có chủ quyền | Viettel và FPT tham gia chương trình AI có chủ quyền của Nvidia; FPT triển khai hạ tầng Nvidia HGX B300 |
+| Khung pháp lý | Luật Trí tuệ nhân tạo đã có hiệu lực |
+
+**Phân tích độ nhạy: nếu chu kỳ AI toàn cầu đảo chiều [NĐ]**
+
+| Kịch bản AI 2027–2028 | Capex hyperscaler 2027 | Cổ phiếu AI | GDP thế giới | XK điện tử VN | GDP Việt Nam (so với cơ sở) |
+|---|---|---|---|---|---|
+| **A. Tiếp tục mở rộng** (~50%) | +40–60% (~1.200–1.300 tỷ USD) | Đi ngang/tăng nhẹ, phân hóa | Cơ sở (~3,3%) | +20–35% | Cơ sở (8–9%) |
+| **B. "Tiêu hóa" – chậm lại** (~35%) | +10–20%, 2028 đi ngang | −15–25% | −0,2 đến −0,4 điểm % | +0–10% | **−0,8 đến −1,5 điểm %** |
+| **C. Đổ vỡ – cắt mạnh** (~15%) | Cắt 30–40% so với kế hoạch | −30–40%, lan sang tín dụng | −0,7 đến −1,0 điểm % | −10 đến −20% | **−2 đến −3 điểm %** |
+
+*Cách ước tính: XK điện tử ~32% GDP; hàm lượng giá trị gia tăng nội địa của khối FDI điện tử thấp (~15–25%), nên tác động lên GDP nhỏ hơn nhiều so với tác động lên kim ngạch; cộng thêm hiệu ứng lên FDI, việc làm, tiêu dùng và tâm lý thị trường.*
+
+**Điểm mạnh – điểm yếu của Việt Nam trong cuộc đua AI:**
+
+| Điểm mạnh | Điểm yếu / rủi ro |
+|---|---|
+| Vị trí trong chuỗi cung ứng phần cứng AI (máy chủ, linh kiện, đế bán dẫn) | Giá trị gia tăng nội địa thấp, phụ thuộc vài tập đoàn FDI |
+| Lực lượng lao động trẻ, mức sử dụng AI cao nhất khu vực (38% hằng ngày) | Thiếu kỹ sư AI, bán dẫn trình độ cao |
+| Chính sách ủng hộ (Luật AI, chiến lược bán dẫn, Nghị quyết KH-CN) | **Điện**: nguồn và lưới chưa theo kịp nhu cầu trung tâm dữ liệu |
+| Doanh nghiệp nội có năng lực (FPT, Viettel, CMC) | Gia công phần mềm cấp thấp chịu áp lực giảm giá do AI |
+| Chi phí thấp hơn Singapore, Malaysia cho trung tâm dữ liệu | Thuế quan Mỹ (đề xuất 35%), kiểm soát xuất khẩu chip, nguy cơ bị xem là "kênh chuyển tải" |
+
+---
+
+### 6.10. Kết luận về AI và chỉ báo theo dõi
+
+**Năm kết luận chính:**
+1. **AI là động lực tăng trưởng thật** – nhưng phần lớn qua *đầu tư*, chưa qua *năng suất*. Tăng trưởng 2027 của Mỹ và của các nước xuất khẩu phần cứng (trong đó có Việt Nam) **phụ thuộc vào việc capex AI có tiếp tục tăng hay không**.
+2. **Rủi ro chuyển từ "định giá" sang "tín dụng":** khi AI được tài trợ bằng nợ và tín dụng tư nhân, một đợt điều chỉnh không còn chỉ là chuyện của cổ đông. Đây là điểm IMF nhấn mạnh và là rủi ro hệ thống mới của 2027–2028.
+3. **AI gây lạm phát ngắn hạn** (chip nhớ, thiết bị, điện) và **giảm phát trung hạn** (dịch vụ) → góp phần khiến lãi suất cao lâu hơn trong 2027.
+4. **Lao động:** chưa có thất nghiệp hàng loạt; tác động tập trung ở việc làm cấp đầu vào và văn phòng. Việt Nam ít phơi nhiễm hơn về số lượng, nhưng nhóm bị ảnh hưởng là lao động trẻ, có kỹ năng ở đô thị.
+5. **Với Việt Nam, AI là "đòn bẩy hai chiều":** đóng góp lớn vào tăng trưởng 2026 (XK điện tử +84%), nhưng nếu chu kỳ AI chậm lại, GDP 2027 có thể thấp hơn kịch bản cơ sở 0,8–3 điểm %. Đa dạng hóa (giá trị gia tăng nội địa, trung tâm dữ liệu, phần mềm, điện) là ưu tiên.
+
+**Chỉ báo theo dõi (AI dashboard):**
+
+| Chỉ báo | Tần suất | Ngưỡng cảnh báo |
+|---|---|---|
+| Hướng dẫn capex của Microsoft, Alphabet, Amazon, Meta, Oracle | Hằng quý (KQKD) | Lần đầu cắt/giữ nguyên capex năm sau |
+| Doanh thu, đơn hàng tồn của Nvidia, TSMC, SK Hynix, Samsung | Hằng quý | Đơn hàng tồn giảm 2 quý liên tiếp |
+| Giá DRAM/HBM giao ngay | Hằng tuần | Giảm >20% so với đỉnh |
+| Doanh thu run-rate các công ty AI lớn | Không định kỳ | Tăng trưởng chậm dưới 2 lần/năm |
+| Phát hành trái phiếu, private credit cho trung tâm dữ liệu; chênh lệch lãi suất trái phiếu công nghệ | Hằng tháng | Chênh lệch lãi suất tăng mạnh |
+| Tỷ trọng top 10 trong S&P 500 | Hằng tháng | >40% kèm lợi nhuận giảm |
+| Tuyển dụng cấp đầu vào CNTT, BPO (Mỹ, Ấn Độ, Việt Nam) | Hằng quý | Giảm tiếp >10%/năm |
+| XK máy tính – điện tử – linh kiện của Việt Nam | Hằng tháng | Tăng trưởng dưới 10% y/y |
+| Tiến độ nguồn điện & trung tâm dữ liệu tại Việt Nam | Hằng quý | Chậm tiến độ, cắt điện mùa khô |
+
+---
+
+## 7. Các kênh truyền dẫn Thế giới → Việt Nam (2027–2028)
 
 | Kênh | Cơ chế | Mức độ ảnh hưởng |
 |---|---|---|
@@ -448,7 +691,7 @@
 
 ---
 
-## 7. Kịch bản 2027–2028
+## 8. Kịch bản 2027–2028
 
 *Xác suất là đánh giá chủ quan [NĐ].*
 
@@ -464,7 +707,7 @@
 
 ---
 
-## 8. Bộ chỉ báo cần theo dõi (dashboard)
+## 9. Bộ chỉ báo cần theo dõi (dashboard)
 
 **Thế giới**
 - Giá Brent & tình hình eo Hormuz (ngưỡng cảnh báo: >110 USD).
@@ -472,6 +715,7 @@
 - Lợi suất UST 10 năm (ngưỡng: >5%); chỉ số USD (DXY).
 - Kết quả đàm phán Mỹ–Trung (mốc 1/2027).
 - Capex AI của các hyperscaler, định giá cổ phiếu công nghệ.
+- Hướng dẫn capex AI của các hyperscaler, giá DRAM/HBM, chênh lệch lãi suất trái phiếu công nghệ (chi tiết ở mục 6.10).
 - PMI sản xuất toàn cầu, PMI Trung Quốc; CPI/PPI Trung Quốc.
 
 **Việt Nam**
@@ -492,7 +736,7 @@
 
 ---
 
-## 9. Hàm ý cho doanh nghiệp và nhà đầu tư [NĐ]
+## 10. Hàm ý cho doanh nghiệp và nhà đầu tư [NĐ]
 
 1. **Lãi suất & tỷ giá:** Không kỳ vọng lãi suất VND giảm sâu trong 2027; doanh nghiệp vay USD nên phòng ngừa rủi ro tỷ giá (mất giá 2–3%/năm là kịch bản cơ sở).
 2. **Ngành hưởng lợi tương đối:** hạ tầng – vật liệu xây dựng (đầu tư công), khu công nghiệp & logistics (FDI), điện – năng lượng (thiếu cung), ngân hàng (tín dụng tăng, nhưng phân hóa theo chất lượng tài sản), tiêu dùng nội địa (thu nhập tăng).
@@ -501,18 +745,19 @@
 
 ---
 
-## 10. Giới hạn của nghiên cứu
+## 11. Giới hạn của nghiên cứu
 
 - Đây là nghiên cứu **dự báo** tại thời điểm 06/12/2026; các sự kiện địa chính trị có thể thay đổi kịch bản rất nhanh.
 - Một số số liệu 2026 từ nguồn thứ cấp/bảng tin tự động (đánh dấu ⚠️) cần đối chiếu với **NSO (TCTK), NHNN, Bộ Tài chính, USTR/CBP** trước khi dùng cho quyết định.
 - Số liệu lịch sử thế giới 2019–2025 là xấp xỉ để so sánh xu hướng.
 - Mục 5 dùng nhiều số liệu sơ bộ công bố đầu tháng 12/2026 (CPI, XNK, bán lẻ, PMI của Việt Nam; NFP Mỹ; HICP khu vực Euro). Các con số nợ xấu, LDR và khối ngoại khác nhau theo phạm vi mẫu (27–29 ngân hàng; HOSE hay cả 3 sàn). Ước lượng tác động thuế quan lên GDP là tính toán thô, không phải mô hình cân bằng tổng thể.
+- Chương AI (mục 6) dựa nhiều vào ước tính của ngân hàng đầu tư và báo chí tài chính; số liệu capex trộn lẫn capex tiền mặt và thuê tài chính, doanh thu AI là run-rate (không phải doanh thu ghi nhận). Phân tích độ nhạy GDP Việt Nam theo kịch bản AI là ước lượng thô của báo cáo.
 - Chưa có số liệu CPI/PPI tháng 11/2026 của Trung Quốc (công bố khoảng 9–10/12) và quyết định lãi suất Fed ngày 9/12, ECB ngày 17/12.
 - Chưa xác minh được: dự báo World Bank cho Việt Nam 2027, trạng thái nâng hạng thị trường chứng khoán FTSE, IMF Fiscal Monitor 10/2026.
 
 ---
 
-## 11. Nguồn tham khảo
+## 12. Nguồn tham khảo
 
 **Thế giới**
 - [IMF — World Economic Outlook, October 2026: Resilience Under Strain, Urgent Choices](https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026)
@@ -582,6 +827,50 @@
 - [Vietstock Daily 26/11/2026](https://vietstock.vn/2026/11/vietstock-daily-26112026-thanh-khoan-am-dam-1636-1517738.htm)
 - [Tiền Phong — Giao dịch bất động sản nửa cuối 2026](https://tienphong.vn/giao-dich-bat-dong-san-nua-cuoi-2026-dien-bien-ra-sao-post1853746.tpo)
 - [CafeLand — Sức mua BĐS giảm còn 49% nửa đầu 2026](https://cafeland.vn/tin-tuc/suc-mua-bat-dong-san-giam-con-49-trong-nua-dau-nam-2026-155907.html)
+
+**Bổ sung cho chương AI (mục 6)**
+- [Yahoo Finance — Why JPMorgan says 2027 will be "a big and strange year in AI capex"](https://finance.yahoo.com/technology/ai/articles/why-jpmorgan-says-2027-big-195029907.html)
+- [FourWeekMBA — JPMorgan sees Big Tech capex up 58% to $1.27T in 2027](https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/)
+- [Motley Fool — Hyperscalers projected to spend $1.3 trillion on capex in 2027](https://www.fool.com/investing/2026/09/06/hyperscalers-driving-ai-capex-cash-flow/)
+- [Motley Fool — The biggest debate about hyperscalers right now](https://www.fool.com/investing/2026/12/02/this-chart-highlights-the-biggest-debate-about-hyperscalers-right-now/)
+- [CloudZero — AI capex: the $730 billion bill](https://www.cloudzero.com/blog/ai-capex/)
+- [404K Research — Big Tech Q3 capex deep dive](https://404kresearch.substack.com/p/big-tech-q3-capex-deep-dive-2027)
+- [ING Think — How much is AI contributing to US economic growth?](https://think.ing.com/opinions/how-much-is-ai-contributing-to-us-economic-growth/)
+- [Edward Conard — What is AI investment crowding out?](https://www.edwardconard.com/macro-roundup/what-is-ai-investment-crowding-out/)
+- [NAI500 — Institutions disagree on AI's contribution](https://nai500.com/blog/2026/10/artificial-intelligence-is-driving-us-economic-expansion-but-institutions-disagree-on-its-contribution/)
+- [IMF — Global Financial Stability Report, October 2026, Executive Summary](https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/execsum.pdf)
+- [Computing — AI share price crash could threaten global financial stability, IMF warns](https://www.computing.co.uk/news/2026/ai/ai-crash-threatens-global-financial-stability-imf)
+- [finews — IMF warns of dangerous mix of AI boom and debt](https://finews.com/news/english-news/73956-international-monetary-fund-imf-government-debt-rises-tech-companies-are-increasingly-financing-their-ai-investments-with-loans-bond-markets-under-pressure-financial-interdependencies-within-the-ai-industry-1791896095786)
+- [J.P. Morgan — S&P 500 biggest stocks over time](https://www.jpmorgan.com/insights/investing/investment-strategy/sp-500-biggest-stocks-over-time)
+- [Motley Fool — S&P 500 concentrated in tech giants](https://www.fool.com/investing/2026/10/14/sp-500-concentrated-tech-giant-buy-stocks)
+- [FourWeekMBA — 11 AI companies make up 29% of the S&P 500](https://fourweekmba.com/ai-11-ai-companies-make-up-29-of-the-sp-500-spy-data-shows/)
+- [Inc42 — Anthropic, SaaS panic and the Indian IT sell-off](https://inc42.com/buzz/anthropic-saas-panic-and-the-indian-it-sell-off-what-really-happened/)
+- [Business Today — Why the stock market is jittery over AI (Infosys, TCS)](https://businesstoday.in/markets/stocks/story/explainer-why-stock-market-is-jittery-over-ai-and-what-it-means-for-infosys-tcs-others-516244-2026-02-16)
+- [Axios — OpenAI's annual recurring revenue nears $70B](https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b)
+- [Epoch AI — Anthropic and OpenAI revenue](https://epoch.ai/data-insights/anthropic-openai-revenue)
+- [Bloomberg Government — "Black box" revenue from Anthropic and OpenAI](https://news.bgov.com/securities-law/black-box-revenue-from-anthropic-and-openai-stumps-traders)
+- [McKinsey — The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
+- [Deloitte — State of AI in the enterprise](https://www.deloitte.com/global/en/what-we-do/capabilities/ai/research/state-of-ai-in-enterprise.html)
+- [Bloomberg — The AI boom's memory chip shortage](https://www.bloomberg.com/graphics/2026-ai-boom-memory-chip-shortage/)
+- [Singapore EDB — DRAM expected to jump 90% in Q1 2026](https://www.edb.gov.sg/en/news-and-insights/insights/the-ai-boom-has-made-memory-chips-the-star-of-the-show-singapore-stakes-its-role-in-advanced-packaging)
+- [IDC — Global memory shortage and the smartphone/PC markets](https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/)
+- [Stanford SIEPR — What is really happening to jobs?](https://siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality)
+- [The College Investor — Stanford: entry-level software jobs down nearly 20%](https://thecollegeinvestor.com/81990/stanford-study-entry-level-software-jobs-down-nearly-20-as-ai-reshapes-hiring-for-college-grads/)
+- [Fortune — AI will kill the path to your first job](https://fortune.com/2026/04/29/ai-agentic-entry-level-jobs-disappearing-yale-celi-sonnenfeld/)
+- [IEA — Key questions on energy and AI](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary)
+- [IEA — Data centre electricity use surged in 2025](https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions)
+- [S&P Global — AI boom set to double data center power demand by 2030](https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea)
+- [ILO — Generative AI could transform millions of jobs in Viet Nam](https://www.ilo.org/resource/news/generative-ai-could-transform-millions-jobs-viet-nam-new-ilo-brief-shows)
+- [PwC Việt Nam — Hopes and Fears 2025](https://www.pwc.com/vn/vn/publications/vietnam-publications/hopes-fears-vietnam-2025.html)
+- [Vietnam News — AI won't replace jobs, but professionals feel less confident](https://vietnamnews.vn/economy/1798635/ai-won-t-replace-jobs-but-viet-nam-s-professionals-feel-less-confident.html)
+- [TechRepublic — Vietnam's AI hardware boom](https://www.techrepublic.com/article/news-ai-hardware-growth-apac-vietnam/)
+- [VCCI — Foxconn mở rộng sản xuất, đưa Việt Nam vào chuỗi cung ứng máy chủ AI](https://vcci.com.vn/tin-tuc/foxconn-mo-rong-san-xuat-dua-viet-nam-vao-chuoi-cung-ung-may-chu-ai-toan-cau)
+- [VnEconomy — Foxconn tăng cường đầu tư vào Việt Nam](https://vneconomy.vn/techconnect/foxconn-tang-cuong-dau-tu-vao-viet-nam-mo-rong-san-xuat-may-chu-ai.htm)
+- [Báo Chính phủ — Việt Nam ở trung tâm bản đồ thương mại AI châu Á (HSBC)](https://en.baochinhphu.vn/viet-nam-is-at-the-heart-of-asias-new-ai-trade-map-hsbc-111260716094441029.htm)
+- [TNGlobal — FPT, Viettel join Nvidia's sovereign AI push](https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/)
+- [VietnamBiz — Data Center AI: cuộc chơi của "giới nhà giàu"](https://vietnambiz.vn/data-center-ai-cuoc-choi-danh-rieng-cho-gioi-nha-giau-2026616172918851.htm)
+- [Báo Tuyên Quang — Trung tâm dữ liệu Viettel Hòa Lạc 2](https://baotuyenquang.com.vn/khoa-hoc-cong-nghe/202606/viet-nam-co-trung-tam-du-lieu-dat-chuan-uptime-tier-iii-dau-tien-tai-khu-vuc-chau-a-thai-binh-duong-a082b57/)
+- [DataCore — Làn sóng đầu tư trung tâm dữ liệu AI 7 tỷ USD](https://blog.datacore.vn/vi/trung-tam-du-lieu-ai-viet-nam-2026/)
 
 **Việt Nam**
 - [VietnamPlus — NA resolution sets target of at least 10% GDP growth for 2027](https://en.vietnamplus.vn/na-resolution-sets-target-of-at-least-10-gdp-growth-for-2027-post356269.vnp)
