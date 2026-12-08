@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Kế hoạch bán hàng siphutung.com · Bản 2: một người vận
+hành</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style type="text/css">:root{--ink:#1f2328;--muted:#5b6470;--accent:#0b5cad;--line:#d8dee4;--bg:#f6f8fa}
+  body{font-family:"Segoe UI","Noto Sans","Helvetica Neue",Arial,sans-serif;color:var(--ink);max-width:960px;margin:0 auto;padding:40px 32px;line-height:1.6;font-size:15px}
+  h1{font-size:28px;color:var(--accent);border-bottom:3px solid var(--accent);padding-bottom:8px;margin-bottom:4px}
+  h2{font-size:21px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+  h3{font-size:17px;margin-top:24px}
+  h4{font-size:15px;margin-top:18px;color:#24364d}
+  blockquote{background:var(--bg);border-left:4px solid var(--accent);margin:16px 0;padding:10px 16px;color:var(--muted)}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+  th{background:#eaf1fb}
+  tr:nth-child(even) td{background:#fbfcfd}
+  a{color:var(--accent);text-decoration:none;word-break:break-word}
+  hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+  code{background:var(--bg);padding:1px 4px;border-radius:3px}
+  @media print{body{padding:0;max-width:none;font-size:11pt}h2,h3,h4{break-after:avoid;page-break-after:avoid}tr{break-inside:avoid;page-break-inside:avoid}thead{display:table-header-group}a{color:var(--ink)}}
+  </style>
+</head>
+<body>
+<h1
+id="kế-hoạch-bán-hàng-siphutung.com-bản-2-một-người-vận-hành-định-vị-thương-mại">Kế
+hoạch bán hàng siphutung.com · Bản 2: một người vận hành, định vị thương
+mại</h1>
+<h3
+id="mục-tiêu-600-triệu-đồngtháng-facebook-ads-là-phễu-chính-ngân-sách-ads-15-doanh-thu">Mục
+tiêu 600 triệu đồng/tháng · Facebook Ads là phễu chính · ngân sách ads
+15% doanh thu</h3>
+<blockquote>
+<p><strong>Ngày lập:</strong> 08/12/2026 · <strong>Thay thế</strong> bản
+“Kế hoạch nội dung bán hàng 600 triệu” cùng ngày, theo ba thông tin mới
+của founder:</p>
+<ol type="1">
+<li>Hiện chỉ có một người làm.</li>
+<li>Định vị thuần thương mại.</li>
+<li>Facebook Ads là phễu chính, ngân sách 15% doanh thu.</li>
+</ol>
+<p><strong>Kèm theo:</strong>
+<code>siphutung-lich-noi-dung-4-tuan-ban-2.csv</code>. <strong>Quy
+ước:</strong> [GĐ] là giả định, cần thay bằng số thật sau 2–4 tuần.</p>
+</blockquote>
+<hr />
+<h2 id="tóm-tắt-những-gì-thay-đổi-so-với-bản-1">1. Tóm tắt: những gì
+thay đổi so với bản 1</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hạng mục</th>
+<th>Bản 1</th>
+<th><strong>Bản 2</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Định vị</td>
+<td>“Hàng Kava cho ca khó của thợ” (kể chuyện kỹ thuật)</td>
+<td><strong>“Nhà phân phối phụ tùng xe máy chuẩn, đúng mã, chất lượng.
+Giá sỉ cho thợ và tiệm.”</strong></td>
+</tr>
+<tr class="even">
+<td>Nội dung</td>
+<td>6 trụ cột, có giáo dục, chủ tiệm, livestream</td>
+<td><strong>4 trụ cột thương mại:</strong> Sản phẩm theo xe · Chất lượng
+· Nhà phân phối thật · Ưu đãi</td>
+</tr>
+<tr class="odd">
+<td>Sản xuất</td>
+<td>Thợ dẫn, 7 video/tuần, 1 livestream/tuần</td>
+<td><strong>1 buổi quay sản phẩm/tuần (khoảng 3 giờ)</strong>; AI dựng
+ra 20–30 creative; không livestream giai đoạn đầu</td>
+</tr>
+<tr class="even">
+<td>Website</td>
+<td>2 bài blog/tuần</td>
+<td><strong>Tạm dừng blog.</strong> Ưu tiên trang sản phẩm, ảnh thật,
+catalog cho quảng cáo</td>
+</tr>
+<tr class="odd">
+<td>Bán hàng</td>
+<td>Sale Zalo, KOC, đại lý</td>
+<td><strong>Tự động hóa khâu lọc khách và báo giá trước.</strong> Tuyển
+người theo mốc đơn hàng</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kết luận quan trọng nhất:</strong> một người tự làm hết
+(quảng cáo, trả tin, đóng hàng, gửi hàng, hóa đơn) thì <strong>trần thực
+tế khoảng 300–400 triệu/tháng</strong> [GĐ]. Giới hạn không nằm ở số giờ
+mà ở <strong>tốc độ trả tin</strong>. Muốn tới 600 triệu cần thêm
+<strong>1 người đóng hàng bán thời gian</strong> (từ khoảng 300 triệu)
+và <strong>1 sale Zalo</strong> (từ khoảng 400 triệu). Cả hai đều trả
+được bằng lãi gộp tăng thêm (xem mục 3).</p>
+<hr />
+<h2 id="định-vị-thương-mại">2. Định vị thương mại</h2>
+<h3 id="một-câu-định-vị">2.1. Một câu định vị</h3>
+<blockquote>
+<p><strong>Sỉ Phụ Tùng: nhà phân phối phụ tùng xe máy hàng chuẩn, đúng
+mã, chất lượng. Giá sỉ cho thợ, tiệm và cửa hàng phụ tùng toàn
+quốc.</strong></p>
+</blockquote>
+<h3 id="ba-cam-kết-phải-đo-được-không-chỉ-là-lời-hứa">2.2. Ba cam kết
+phải đo được (không chỉ là lời hứa)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cam kết</th>
+<th>Thể hiện cụ thể</th>
+<th>Bằng chứng trong nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Đúng mã</strong></td>
+<td>Kiểm mã và dòng xe trước khi xuất. Giao sai mã thì đổi miễn phí,
+shop chịu ship</td>
+<td>Clip kiểm mã khi đóng hàng; bảng lắp theo xe trên từng sản phẩm</td>
+</tr>
+<tr class="even">
+<td><strong>Chuẩn chất lượng</strong></td>
+<td>Thông số rõ ràng (ví dụ thép 20CrMnTi tôi 58–62 HRC, phíp FCC, vòng
+bi BS1 Nhật); hàng mới; <strong>bảo hành ghi rõ số tháng</strong> theo
+nhóm hàng</td>
+<td>Cận cảnh sản phẩm, thông số trên màn hình, tem, bao bì</td>
+</tr>
+<tr class="odd">
+<td><strong>Nhà phân phối thật</strong></td>
+<td>Kho ở Long Biên; tên công ty và mã số thuế; xuất hóa đơn VAT; giao
+toàn quốc</td>
+<td>Clip kho, kệ hàng, đơn đi nhà xe, mẫu hóa đơn (che thông tin
+khách)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="câu-chữ-nên-dùng-và-nên-tránh">2.3. Câu chữ nên dùng và nên
+tránh</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nên dùng</th>
+<th>Tránh (rủi ro bị Meta từ chối quảng cáo, vi phạm Luật Quảng cáo,
+hoặc thợ không tin)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“Hàng chuẩn, đúng mã, có hóa đơn VAT”</td>
+<td>“Tốt nhất”, “rẻ nhất”, “số 1”, “duy nhất” (không có chứng cứ)</td>
+</tr>
+<tr class="even">
+<td>“Thép 20CrMnTi tôi cứng 58–62 HRC” (thông số cụ thể)</td>
+<td>“Cam kết 100%”, “bền vĩnh viễn”</td>
+</tr>
+<tr class="odd">
+<td>“Giao sai mã đổi miễn phí”</td>
+<td>So sánh hoặc chê thương hiệu khác bằng tên</td>
+</tr>
+<tr class="even">
+<td>“Giá sỉ theo cấp cho thợ và tiệm”</td>
+<td>Ghi “chính hãng Honda/Yamaha” cho hàng Kava</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="bài-toán-600-triệu-với-một-người">3. Bài toán 600 triệu với một
+người</h2>
+<h3 id="khối-lượng-việc-khi-đạt-600-triệu-gđ">3.1. Khối lượng việc khi
+đạt 600 triệu [GĐ]</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Khối lượng</th>
+<th>Thời gian/ngày (26 ngày/tháng)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trả tin khách mới (Messenger, Zalo)</td>
+<td>khoảng 550 cuộc/tháng ≈ 21/ngày × 5–7 phút</td>
+<td>2–2,5 giờ</td>
+</tr>
+<tr class="even">
+<td>Chăm khách cũ, báo giá, chốt đơn lặp</td>
+<td>khoảng 200 đơn/tháng ≈ 8/ngày × 5 phút</td>
+<td>0,7 giờ</td>
+</tr>
+<tr class="odd">
+<td>Đóng hàng, tạo vận đơn, ra nhà xe</td>
+<td>khoảng 260 đơn/tháng ≈ 10/ngày × 10 phút</td>
+<td>1,7 giờ</td>
+</tr>
+<tr class="even">
+<td>Nhập hàng, kiểm kho, hóa đơn VAT, đối soát COD</td>
+<td></td>
+<td>1 giờ</td>
+</tr>
+<tr class="odd">
+<td>Quảng cáo (xem số, tắt, tăng)</td>
+<td></td>
+<td>0,5 giờ</td>
+</tr>
+<tr class="even">
+<td>Sản xuất nội dung (quy ra mỗi ngày)</td>
+<td></td>
+<td>0,7 giờ</td>
+</tr>
+<tr class="odd">
+<td><strong>Tổng</strong></td>
+<td></td>
+<td><strong>khoảng 6,5–7,5 giờ, không còn thời gian dự
+phòng</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Một người vẫn làm được về số giờ. Vấn đề là <strong>tốc độ trả
+tin</strong>: khi đang đóng hàng hoặc ra nhà xe thì khách mới phải chờ
+30–60 phút, và tỷ lệ chốt giảm mạnh. Vì vậy cần tuyển người theo mốc
+dưới đây.</p>
+<h3 id="mốc-tuyển-người">3.2. Mốc tuyển người</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Khi nào</th>
+<th>Tuyển</th>
+<th>Chi phí [GĐ]</th>
+<th>Vì sao trả được</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Từ <strong>5 đơn/ngày</strong> trở lên (khoảng 300 triệu/tháng, giá
+trị đơn khoảng 2,3 triệu)</td>
+<td>1 người đóng hàng, nhập hàng, ra nhà xe (bán thời gian, buổi
+chiều)</td>
+<td>4–6 triệu/tháng</td>
+<td>Bằng khoảng 1,5–2% doanh thu ở mức này; giải phóng khoảng 1–2
+giờ/ngày để trả tin. Mùa Tết có thể thuê thời vụ sớm hơn</td>
+</tr>
+<tr class="even">
+<td>Từ <strong>15 cuộc trò chuyện mới/ngày</strong> trở lên (khoảng 400
+triệu/tháng)</td>
+<td>1 sale Zalo (toàn thời gian, lương cứng cộng % doanh số khách
+mới)</td>
+<td>8–12 triệu/tháng</td>
+<td>Bằng khoảng 2–3% doanh thu; trả tin dưới 5 phút làm tăng tỷ lệ chốt;
+founder chuyển sang quảng cáo, nguồn hàng, đại lý</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ngân-sách-quảng-cáo-và-trần-chi-phí">3.3. Ngân sách quảng cáo và
+trần chi phí</h3>
+<p>(Giữ nguyên phần tính ở bản 1.)</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tháng</th>
+<th>Doanh thu mục tiêu</th>
+<th>Ads (15%)</th>
+<th>Trần chi phí/khách mới (CAC)</th>
+<th>Trần chi phí/tin nhắn đúng khách</th>
+<th>Nhân sự</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12/2026</td>
+<td>khoảng 120 triệu</td>
+<td>18 triệu</td>
+<td>khoảng 340.000 đ</td>
+<td>khoảng 40.000 đ</td>
+<td>Founder</td>
+</tr>
+<tr class="even">
+<td>1/2027</td>
+<td>khoảng 200 triệu</td>
+<td>30 triệu</td>
+<td>khoảng 500.000 đ</td>
+<td>khoảng 60.000 đ</td>
+<td>Founder (thuê thời vụ đóng hàng nếu cao điểm Tết)</td>
+</tr>
+<tr class="odd">
+<td>2/2027</td>
+<td>khoảng 245 triệu</td>
+<td>37 triệu</td>
+<td>khoảng 900.000 đ</td>
+<td>khoảng 110.000 đ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>3/2027</td>
+<td>khoảng 355 triệu</td>
+<td>53 triệu</td>
+<td>khoảng 610.000 đ</td>
+<td>khoảng 75.000 đ</td>
+<td>+ Đóng hàng bán thời gian</td>
+</tr>
+<tr class="odd">
+<td>4/2027</td>
+<td>khoảng 490 triệu</td>
+<td>74 triệu</td>
+<td>khoảng 850.000 đ</td>
+<td>khoảng 100.000 đ</td>
+<td>+ Sale Zalo</td>
+</tr>
+<tr class="even">
+<td>5/2027</td>
+<td>khoảng 600 triệu</td>
+<td>90 triệu</td>
+<td>khoảng 1,1 triệu đ</td>
+<td>khoảng 135.000 đ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cảnh báo lợi nhuận (nhắc lại):</strong> biên gộp khoảng 30%,
+trừ “mua 10 tặng 1” (khoảng 9%) và 15% quảng cáo thì chỉ còn khoảng 6%,
+chưa trừ lương và ship. Cần biết biên gộp thật. Giữ <strong>ads ≤ 50%
+lãi gộp</strong> và <strong>mỗi khách mới hoàn vốn trong 3
+tháng</strong>.</p>
+<hr />
+<h2 id="bốn-trụ-cột-nội-dung-thương-mại">4. Bốn trụ cột nội dung thương
+mại</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Trụ cột</th>
+<th>Tỷ trọng</th>
+<th>Dạng</th>
+<th>Ví dụ</th>
+<th>Dùng cho</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>C1</strong></td>
+<td><strong>Sản phẩm theo dòng xe</strong></td>
+<td>40%</td>
+<td>Video 8–15 giây hoặc ảnh: sản phẩm cận cảnh + chữ to “Lắp cho: [xe]”
++ giá sỉ cho tiệm</td>
+<td>“Má phanh đĩa trước Air Blade 125 · KAVA’S · đúng mã · giá sỉ cho
+tiệm”</td>
+<td>Quảng cáo tìm khách mới, catalog</td>
+</tr>
+<tr class="even">
+<td><strong>C2</strong></td>
+<td><strong>Chất lượng, hàng chuẩn</strong></td>
+<td>25%</td>
+<td>Video 15–20 giây: cận chất liệu, thông số, quay tay, đo, tem</td>
+<td>“Vòng bi 6301 BS1: quay êm, không rơ. Thông số 12×37×12 mm”</td>
+<td>Quảng cáo tìm khách mới, bám đuổi</td>
+</tr>
+<tr class="odd">
+<td><strong>C3</strong></td>
+<td><strong>Nhà phân phối thật</strong></td>
+<td>15%</td>
+<td>Video 10–20 giây: kho, kệ, kiểm mã, đóng hàng, đơn đi tỉnh, hóa
+đơn</td>
+<td>“Sáng nay 18 đơn đi 9 tỉnh: kiểm mã từng món trước khi gửi”</td>
+<td>Bám đuổi (xóa nghi ngờ “shop online”)</td>
+</tr>
+<tr class="even">
+<td><strong>C4</strong></td>
+<td><strong>Ưu đãi, combo</strong></td>
+<td>20%</td>
+<td>Ảnh hoặc video 10 giây: combo, mua 10 tặng 1, hạn chót</td>
+<td>“Combo phanh trước Tết cho tiệm: 20 bộ tặng 2”</td>
+<td>Bám đuổi, khách cũ, Zalo OA</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mỗi creative đều có:</strong></p>
+<ol type="1">
+<li>Tên sản phẩm và dòng xe trong 2 giây đầu.</li>
+<li>Dòng chữ “Chỉ bán sỉ cho thợ, tiệm, cửa hàng” để lọc người mua
+lẻ.</li>
+<li>Lời kêu gọi “Nhắn tin: tên xe + số lượng → báo giá sỉ”.</li>
+<li>Mã nguồn để biết creative nào ra đơn.</li>
+</ol>
+<hr />
+<h2 id="sản-xuất-nội-dung-cho-một-người">5. Sản xuất nội dung cho một
+người</h2>
+<h3 id="quy-trình-mỗi-tuần-khoảng-45-giờ">5.1. Quy trình mỗi tuần
+(khoảng 4–5 giờ)</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Khi nào</th>
+<th>Việc</th>
+<th>Thời gian</th>
+<th>Đầu ra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thứ 2, 14:00–17:00</td>
+<td><strong>Buổi quay ở kho:</strong> 8–10 sản phẩm của nhóm hàng trong
+tuần. Mỗi sản phẩm quay 3 góc: toàn cảnh, cận chất liệu, trên tay hoặc
+đặt cạnh món cũ. Thêm 2–3 clip kho và đóng hàng</td>
+<td>3 giờ</td>
+<td>Khoảng 40 clip gốc</td>
+</tr>
+<tr class="even">
+<td>Thứ 3 (tối)</td>
+<td><strong>AI dựng:</strong> từ dữ liệu sản phẩm trên web, sinh chữ
+trên màn hình và chú thích. Auto Edit ghép theo 4 mẫu (mục 5.2), mỗi
+video 3 câu mở</td>
+<td>1 giờ</td>
+<td>20–30 creative</td>
+</tr>
+<tr class="odd">
+<td>Thứ 6</td>
+<td><strong>Lên lịch đăng tự nhiên</strong> cho cả tuần (Meta Business
+Suite, TikTok), đưa 5–8 creative mới vào quảng cáo, xem số tuần
+trước</td>
+<td>1 giờ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dụng cụ [GĐ]:</strong> điện thoại, chân máy, 1 hộp chụp sản
+phẩm có đèn (light box), nền đen hoặc trắng cố định, 1 thước kẹp để quay
+thông số. Khoảng 1–2 triệu đồng.</p>
+<h3 id="bốn-mẫu-video-dựng-sẵn">5.2. Bốn mẫu video dựng sẵn</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Mẫu</th>
+<th>Thời lượng</th>
+<th>Cấu trúc</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>M1 · Đúng mã</strong></td>
+<td>8–12 giây</td>
+<td>Sản phẩm xoay (0–3 giây, chữ: tên xe) → mặt lắp và chi tiết (3–8) →
+khung cuối: “Giá sỉ cho tiệm · Nhắn tên xe”</td>
+</tr>
+<tr class="even">
+<td><strong>M2 · Cận chất lượng</strong></td>
+<td>15–20 giây</td>
+<td>Cận chất liệu (chữ: thông số) → thao tác (quay bi, bẻ thử, đo) →
+tem, bao bì → khung cuối</td>
+</tr>
+<tr class="odd">
+<td><strong>M3 · Đơn đi tỉnh</strong></td>
+<td>10–15 giây</td>
+<td>Kệ hàng → kiểm mã từng món → đóng thùng ghi tỉnh → ra nhà xe. Chữ:
+“Hôm nay X đơn đi Y tỉnh”</td>
+</tr>
+<tr class="even">
+<td><strong>M4 · Combo</strong></td>
+<td>Ảnh hoặc 8 giây</td>
+<td>Bày combo trên nền cố định, chữ to: tên combo, số món, quà tặng, hạn
+chót</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Câu mở cho quảng cáo (chọn 3 cho mỗi video):</strong></p>
+<ol type="1">
+<li>“[Dòng xe] · [tên món] · hàng chuẩn, đúng mã”</li>
+<li>“Tiệm sửa xe lấy sỉ [món] ở đâu cho đúng mã?”</li>
+<li>“[Món] [xe]: kiểm mã trước khi gửi, sai mã đổi miễn phí”</li>
+<li>“Giá sỉ [món] cho thợ, tiệm. Có hóa đơn VAT”</li>
+<li>“Hôm nay [số] đơn [món] đi [tỉnh]”</li>
+<li>“Thông số [món]: [thông số]. Nhắn tên xe để lấy giá sỉ”</li>
+</ol>
+<h3 id="đăng-ở-đâu">5.3. Đăng ở đâu</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kênh</th>
+<th>Làm gì</th>
+<th>Công sức</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Facebook Ads</strong></td>
+<td>Phễu chính (mục 6)</td>
+<td>20–30 phút/ngày</td>
+</tr>
+<tr class="even">
+<td>Facebook Page, Reels</td>
+<td>Đăng lại creative, 1 bài/ngày, lên lịch sẵn</td>
+<td>Nằm trong buổi thứ 6</td>
+</tr>
+<tr class="odd">
+<td>TikTok, YouTube Shorts</td>
+<td>Đăng lại cùng video, không làm riêng</td>
+<td>Nằm trong buổi thứ 6</td>
+</tr>
+<tr class="even">
+<td>Zalo OA</td>
+<td>1 tin/tuần: combo hoặc hàng mới</td>
+<td>15 phút</td>
+</tr>
+<tr class="odd">
+<td>Website</td>
+<td>Không viết blog. Thêm ảnh thật vào trang sản phẩm, đưa đủ mã, tạo
+catalog</td>
+<td>Làm một lần (mục 8)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="facebook-ads-khi-chỉ-có-một-người">6. Facebook Ads khi chỉ có
+một người</h2>
+<h3 id="cấu-trúc-đơn-giản">6.1. Cấu trúc đơn giản</h3>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Giai đoạn</th>
+<th>Chiến dịch</th>
+<th>Ngân sách</th>
+<th>Mục tiêu tối ưu</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Tháng 12–1</strong> (18–30 triệu)</td>
+<td>A. Tìm khách mới</td>
+<td>80%</td>
+<td>Tin nhắn Messenger</td>
+<td>C1, C2</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>B. Bám đuổi (người xem video, vào web, nhắn tin chưa mua;
+<strong>loại khách đã mua</strong>)</td>
+<td>20%</td>
+<td>Tin nhắn</td>
+<td>C3, C4</td>
+</tr>
+<tr class="odd">
+<td><strong>Từ tháng 2</strong> (trên 35 triệu)</td>
+<td>Thêm C. <strong>Quảng cáo catalog sản phẩm</strong> cho người đã xem
+trang sản phẩm</td>
+<td>khoảng 15%</td>
+<td>Tin nhắn hoặc lượt nhấn Zalo trên web</td>
+<td>Tự động từ catalog</td>
+</tr>
+<tr class="even">
+<td><strong>Từ tháng 4</strong> (có sale)</td>
+<td>Thêm D. Tuyển đại lý (lead form)</td>
+<td>khoảng 10%</td>
+<td>Lead</td>
+<td>C3, chính sách đại lý</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Vì sao chưa dùng lead form ngay:</strong> lead form bắt phải
+gọi lại trong 15 phút. Một người vừa đóng hàng thì không kịp. Messenger
+có trả lời tự động hợp với một người hơn.</p>
+<h3 id="tự-động-hóa-khâu-lọc-khách-quan-trọng-nhất">6.2. Tự động hóa
+khâu lọc khách (quan trọng nhất)</h3>
+<p><strong>Tin trả lời tự động trên Messenger</strong> (dùng công cụ có
+sẵn của Meta Business Suite):</p>
+<ol type="1">
+<li>“Chào anh, Sỉ Phụ Tùng <strong>chỉ bán sỉ</strong> cho thợ, tiệm,
+cửa hàng phụ tùng. Anh là:” → nút <strong>[Thợ, chủ tiệm] [Cửa hàng phụ
+tùng] [Người đi xe]</strong></li>
+<li>Nếu chọn <em>Người đi xe</em>: “Dạ bên em không bán lẻ. Anh mang xe
+ra tiệm gần nhà, tiệm có thể lấy hàng Kava qua bên em ạ.” <strong>Kết
+thúc, không tốn công trả lời.</strong></li>
+<li>Nếu chọn <em>Thợ</em> hoặc <em>Cửa hàng</em>: “Anh gửi giúp em: (1)
+tiệm ở tỉnh nào, (2) tên xe, đời xe và món cần lấy, (3) số lượng. Em báo
+mã và giá sỉ ngay. Anh muốn nhận qua Zalo thì để lại số ạ.”</li>
+<li>Ngoài giờ: “Em nhận tin rồi, 8:00 sáng mai em báo giá ngay cho
+anh.”</li>
+</ol>
+<p><strong>Mẫu trả lời nhanh</strong> (lưu sẵn trong Messenger và Zalo):
+báo mã, báo giá, xác nhận đơn, thông tin chuyển khoản, phí ship, chính
+sách đổi trả.</p>
+<p><strong>AI hỗ trợ tra mã:</strong> dán ảnh món cũ hoặc tên xe vào trợ
+lý AI đã nạp bảng tra Kava, để AI gợi ý mã. Founder chỉ kiểm lại rồi
+gửi.</p>
+<h3 id="năm-con-số-xem-mỗi-ngày-khoảng-5-phút">6.3. Năm con số xem mỗi
+ngày (khoảng 5 phút)</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Con số</th>
+<th>Lấy ở đâu</th>
+<th>Ngưỡng [GĐ]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Chi phí hôm qua</td>
+<td>Ads Manager</td>
+<td>Theo ngân sách</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Số tin nhắn đúng khách (đã chọn Thợ hoặc Cửa hàng)</td>
+<td>Hộp thư, nhãn</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><strong>Chi phí/tin nhắn đúng khách</strong></td>
+<td>1 ÷ 2</td>
+<td>≤ trần ở mục 3.3</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Đơn mới hôm qua (đơn đầu và đơn lặp)</td>
+<td>Bảng đơn</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Thời gian trả lời trung bình</td>
+<td>Meta Business Suite</td>
+<td>Dưới 15 phút trong giờ làm</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quy tắc tự động trong Ads Manager</strong> (thiết lập một
+lần):</p>
+<ul>
+<li>Tắt quảng cáo khi đã tiêu bằng 2 lần trần mà không có tin nhắn.</li>
+<li>Báo khi tần suất hiển thị trong 7 ngày vượt 3,5.</li>
+</ul>
+<hr />
+<h2 id="lịch-theo-tháng-nhóm-hàng-đẩy">7. Lịch theo tháng: nhóm hàng
+đẩy</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tháng</th>
+<th>Nhóm hàng chính</th>
+<th>Combo</th>
+<th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12/2026</td>
+<td>Má phanh đĩa, bát phốt, vòng bi bánh</td>
+<td>Combo phanh và cổ lái trước Tết</td>
+<td>Bảo dưỡng trước Tết</td>
+</tr>
+<tr class="even">
+<td>1/2027</td>
+<td>Củ đề, than đề, bộ đề, IC; lá côn, côn văng</td>
+<td>Combo đề và điện mùa lạnh</td>
+<td><strong>Chốt đơn đi tỉnh trước 20/01</strong></td>
+</tr>
+<tr class="odd">
+<td>2/2027</td>
+<td>Tay biên, trục cam, chuông côn, bộ hơi</td>
+<td>Ưu đãi mở hàng đầu năm</td>
+<td>Tháng ngắn vì Tết (06/02)</td>
+</tr>
+<tr class="even">
+<td>3/2027</td>
+<td>Bộ hơi Đài Loan và Nhật, xéc măng</td>
+<td>Combo đồ máy</td>
+<td>Founder tự gọi 10 cửa hàng phụ tùng để chuẩn bị tuyển đại lý</td>
+</tr>
+<tr class="odd">
+<td>4/2027</td>
+<td>Côn sau xe ga, côn 3 búa, bi côn</td>
+<td>Combo xe ga</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>5/2027</td>
+<td>Má phanh, vòng bi, IC, củ đề</td>
+<td>Combo mùa mưa</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="việc-cần-làm-trên-website-và-hệ-thống-làm-một-lần">8. Việc cần
+làm trên website và hệ thống (làm một lần)</h2>
+<p>Sắp theo thứ tự ưu tiên:</p>
+<ol type="1">
+<li><strong>Nút Zalo mở thẳng Zalo.</strong> Hiện đang dẫn về form báo
+giá.</li>
+<li><strong>Ghi tên công ty, mã số thuế, địa chỉ kho</strong> ở chân
+trang. Bảo hành ghi rõ số tháng theo nhóm hàng.</li>
+<li><strong>Ảnh thật</strong> cho các sản phẩm. Dùng luôn ảnh từ buổi
+quay thứ 2, chụp trên nền cố định.</li>
+<li><strong>Đưa đủ mã lên web:</strong> bát phốt 7 loại, bộ hơi, các mã
+bán chạy đang có trong kho. Xóa 3 mã trùng (lá côn Exciter 135 FCC, bộ
+đề Dream/Wave, trục cam Air Blade 2009–2010).</li>
+<li><strong>Catalog Meta:</strong> xuất danh sách sản phẩm (tên, ảnh,
+link, dòng xe) thành catalog để chạy quảng cáo bám đuổi tự động. Catalog
+bắt buộc có giá, nên dùng <strong>“giá lẻ đề xuất”</strong> thay cho giá
+sỉ.</li>
+<li><strong>Pixel và Conversions API:</strong> ghi sự kiện “Contact” khi
+khách bấm Zalo hoặc gọi. Từ tháng 2–3, gửi sự kiện “Purchase” từ bảng
+đơn về Meta.</li>
+<li><strong>Bảng đơn và khách hàng</strong> (Google Sheets là đủ): ngày,
+tên tiệm, tỉnh, số điện thoại, nguồn (mã creative), món, giá trị, đơn
+đầu hay đơn lặp.</li>
+</ol>
+<hr />
+<h2 id="lịch-làm-việc-mẫu-của-founder">9. Lịch làm việc mẫu của
+founder</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Giờ</th>
+<th>Thứ 2</th>
+<th>Thứ 3–5</th>
+<th>Thứ 6</th>
+<th>Thứ 7</th>
+<th>CN</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>8:00–8:30</td>
+<td>Xem 5 con số, xử lý quảng cáo</td>
+<td>←</td>
+<td>←</td>
+<td>←</td>
+<td>15 phút</td>
+</tr>
+<tr class="even">
+<td>8:30–11:30</td>
+<td>Trả tin, báo giá, chốt đơn</td>
+<td>←</td>
+<td>←</td>
+<td>←</td>
+<td>Trả tin buổi sáng</td>
+</tr>
+<tr class="odd">
+<td>11:30–13:30</td>
+<td>Nghỉ, trả tin</td>
+<td>←</td>
+<td>←</td>
+<td>←</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>13:30–15:30</td>
+<td><strong>Quay nội dung (đến 17:00)</strong></td>
+<td>Đóng hàng, ra nhà xe</td>
+<td>Đóng hàng</td>
+<td>Đóng hàng</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>15:30–17:30</td>
+<td></td>
+<td>Trả tin, nhập hàng, hóa đơn</td>
+<td>Lên lịch đăng, đưa creative vào quảng cáo, xem số tuần</td>
+<td>Trả tin, đối soát</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>20:30–21:00</td>
+<td>Trả tin tồn</td>
+<td>←</td>
+<td>← (tối thứ 3: AI dựng video 1 giờ)</td>
+<td>←</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="lịch-4-tuần-đầu-14122026-10012027">10. Lịch 4 tuần đầu
+(14/12/2026 → 10/01/2027)</h2>
+<p>Chi tiết từng creative có trong
+<code>siphutung-lich-noi-dung-4-tuan-ban-2.csv</code>.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tuần</th>
+<th>Nhóm hàng</th>
+<th>Buổi quay thứ 2 (8–10 sản phẩm)</th>
+<th>Creative chính</th>
+<th>Mã nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 · 14–20/12</td>
+<td>Phanh và cổ lái</td>
+<td>Má phanh đĩa trước: AB 125, EX 150, SH (3 đời), Lead, Vision; bát
+phốt DREAM và YAMAHA</td>
+<td>M1 × 6, M2 bát phốt (thông số thép), M3 kho, M4 combo phanh Tết</td>
+<td>P51</td>
+</tr>
+<tr class="even">
+<td>2 · 21–27/12</td>
+<td>Vòng bi</td>
+<td>6201, 6301 (thường và BS1), 6202 RS, 6304, 63/22</td>
+<td>M1 × 5, M2 quay bi, M3 đơn đi tỉnh, M4 combo vòng bi theo lố</td>
+<td>P52</td>
+</tr>
+<tr class="odd">
+<td>3 · 28/12–03/01</td>
+<td>Côn và nồi</td>
+<td>Lá côn FCC và phíp thường (Dream, Wave, Exciter, Jupiter), chuông
+côn, côn văng</td>
+<td>M1 × 5, M2 phíp FCC, M3, M4 nhắc chốt đơn Tết</td>
+<td>P53</td>
+</tr>
+<tr class="even">
+<td>4 · 04–10/01</td>
+<td>Đề và điện</td>
+<td>Củ đề Dream, WS110, AB, Jupiter; than đề; bộ đề; IC</td>
+<td>M1 × 5, M2 mổ củ đề (dây đồng), M3, M4 “còn 10 ngày chốt đơn
+Tết”</td>
+<td>P01</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="rủi-ro-khi-chỉ-có-một-người">11. Rủi ro khi chỉ có một
+người</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rủi ro</th>
+<th>Giảm thiểu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Founder ốm hoặc bận, tin nhắn không ai trả, quảng cáo vẫn chạy</td>
+<td>Đặt quy tắc tự tắt quảng cáo; tin trả lời tự động ngoài giờ; tuyển
+người theo mốc</td>
+</tr>
+<tr class="even">
+<td>Đóng hàng sai mã khi vội</td>
+<td>Checklist kiểm mã, quay clip đóng hàng (dùng luôn làm nội dung
+M3)</td>
+</tr>
+<tr class="odd">
+<td>Tài khoản quảng cáo hoặc trang bị khóa</td>
+<td>Có Business Manager và tài khoản quảng cáo dự phòng; tránh câu chữ ở
+mục 2.3</td>
+</tr>
+<tr class="even">
+<td>Lỗ dù doanh thu tăng</td>
+<td>Biết biên gộp thật; giữ ads ≤ 50% lãi gộp</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cần-số-liệu-để-chốt-kế-hoạch">12. Cần số liệu để chốt kế
+hoạch</h2>
+<ol type="1">
+<li>Biên lãi gộp theo nhóm hàng (sau “mua 10 tặng 1”).</li>
+<li>Doanh thu, số đơn và số khách của tháng gần nhất.</li>
+<li>Chi phí quảng cáo, số tin nhắn và số đơn từ Facebook trong 30 ngày
+qua.</li>
+</ol>
+</body>
+</html>

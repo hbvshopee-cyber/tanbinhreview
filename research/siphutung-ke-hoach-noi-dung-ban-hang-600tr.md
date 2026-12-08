@@ -2,6 +2,8 @@
 
 ### Nội dung để chốt đơn, không phải để lấy lượt xem
 
+> **⚠️ Đã được thay thế** bởi `siphutung-ke-hoach-ban-hang-1-nguoi` (bản 2: một người vận hành, định vị thương mại). Giữ lại để tham khảo.
+>
 > **Ngày lập:** 08/12/2026 · Dành cho founder Sỉ Phụ Tùng. Đi kèm báo cáo "Nghiên cứu thị trường và Kế hoạch hành động 2027" cùng thư mục.
 > **Kèm theo:** `siphutung-lich-noi-dung-4-tuan.csv` (lịch 4 tuần, mở bằng Excel hoặc Google Sheets).
 > **Cập nhật 08/12/2026:** thêm mục 6 "Phễu chính: Facebook Ads, ngân sách 15% doanh thu" theo thông tin của founder.
