@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Sỉ Phụ Tùng · Kava: Nghiên cứu thị trường và Kế hoạch
+2027</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style type="text/css">:root{--ink:#1f2328;--muted:#5b6470;--accent:#0b5cad;--line:#d8dee4;--bg:#f6f8fa}
+  body{font-family:"Segoe UI","Noto Sans","Helvetica Neue",Arial,sans-serif;color:var(--ink);max-width:960px;margin:0 auto;padding:40px 32px;line-height:1.6;font-size:15px}
+  h1{font-size:28px;color:var(--accent);border-bottom:3px solid var(--accent);padding-bottom:8px;margin-bottom:4px}
+  h2{font-size:21px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:36px}
+  h3{font-size:17px;margin-top:24px}
+  h4{font-size:15px;margin-top:18px;color:#24364d}
+  blockquote{background:var(--bg);border-left:4px solid var(--accent);margin:16px 0;padding:10px 16px;color:var(--muted)}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+  th{background:#eaf1fb}
+  tr:nth-child(even) td{background:#fbfcfd}
+  a{color:var(--accent);text-decoration:none;word-break:break-word}
+  hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+  code{background:var(--bg);padding:1px 4px;border-radius:3px}
+  @media print{body{padding:0;max-width:none;font-size:11pt}h2,h3,h4{break-after:avoid;page-break-after:avoid}tr{break-inside:avoid;page-break-inside:avoid}thead{display:table-header-group}a{color:var(--ink)}}
+  </style>
+</head>
+<body>
+<h1
+id="sỉ-phụ-tùng-siphutung.com-hàng-kava-nghiên-cứu-thị-trường-và-kế-hoạch-hành-động-2027">Sỉ
+Phụ Tùng (siphutung.com) · hàng Kava: Nghiên cứu thị trường và Kế hoạch
+hành động 2027</h1>
+<h3 id="phụ-tùng-xe-máy-giá-sỉ-cho-thợ-b2b-kho-long-biên-hà-nội">Phụ
+tùng xe máy giá sỉ cho thợ · B2B · Kho Long Biên, Hà Nội</h3>
+<blockquote>
+<p><strong>Ngày lập:</strong> 08/12/2026 · <strong>Báo cáo thứ
+năm</strong> trong bộ “Kinh tế 2027–2028”, nối tiếp phần “Sửa chữa và
+phụ tùng xe máy” của báo cáo bán lẻ nội địa. <strong>Dữ liệu:</strong>
+chỉ dùng nguồn công khai. Website siphutung.com được đọc trực tiếp ngày
+08/12/2026 (sitemap, 31 trang, giao diện trên điện thoại). Chưa có số
+liệu nội bộ: doanh số, giá vốn, giá sỉ, số khách, chi phí quảng cáo.
+<strong>Quy ước:</strong> [NĐ] là nhận định hoặc tính toán riêng của báo
+cáo. [GĐ] là giả định cần kiểm chứng bằng số liệu thật. ⚠️ là nguồn chưa
+chắc chắn.</p>
+</blockquote>
+<hr />
+<h2 id="tóm-tắt-điều-hành">1. Tóm tắt điều hành</h2>
+<ol type="1">
+<li><strong>Thị trường đủ lớn, và nhu cầu ở tỉnh còn bền.</strong> Thị
+trường hậu mãi xe máy ước khoảng 60–90 nghìn tỷ đồng/năm, với
+140.000–200.000 điểm sửa xe. Phụ tùng hao mòn cho xe xăng còn tăng nhẹ
+2027 (+2–4%), nhờ kiểm định khí thải. Từ 2028, nhu cầu ở nội đô Hà Nội
+và TP.HCM giảm dần vì xe điện, còn ở nông thôn vẫn bền [NĐ].</li>
+<li><strong>siphutung.com đã có nền kỹ thuật tốt hơn phần lớn đối thủ
+nhỏ:</strong> trang được render sẵn cho Google, có schema Product, FAQ
+và Article, đã gắn Pixel Facebook và TikTok, có 63 bài viết chuyên môn
+và trang sản phẩm có bảng lắp theo xe. Điểm yếu nằm ở <strong>niềm
+tin</strong> và <strong>đường đi tới Zalo</strong>, không nằm ở công
+nghệ.</li>
+<li><strong>Ba lỗ hổng lớn nhất trên web:</strong>
+<ul>
+<li>Trang ghi “hơn 1.000 sản phẩm” nhưng chỉ có <strong>91 mã</strong>.
+“Bộ hơi” được gọi là hàng chủ lực nhưng <strong>không có mã
+nào</strong>. Các hãng NGK, Nissin, GS, YSS, DNA, Recto được nêu nhưng
+cũng <strong>không có mã nào</strong>.</li>
+<li>Nút <strong>“Zalo OA – Nhắn ngay” dẫn về form báo giá</strong>,
+không mở Zalo. Với thợ, Zalo là kênh chốt đơn chính.</li>
+<li>Trang hứa “xuất hóa đơn VAT đầy đủ” nhưng <strong>không ghi tên công
+ty, mã số thuế hay địa chỉ kho cụ thể</strong>. Đúng lúc tiệm sửa xe
+phải chính thức hóa (hóa đơn điện tử, bỏ thuế khoán), đây là thông tin
+thợ sẽ kiểm tra.</li>
+</ul></li>
+<li><strong>Nội dung đã ngừng 2 tháng.</strong> 60/63 bài viết được đăng
+trong 6 ngày (03–08/10/2026), và từ 08/10 đến nay không có bài mới.</li>
+<li><strong>Định vị đề xuất [NĐ]:</strong> “Hàng Kava xử lý <strong>ca
+khó của thợ</strong>”. Mũi nhọn là các mã giải quyết đúng bệnh mà hàng
+thường không xử lý được, ví dụ <strong>bát phốt âm bù dung sai</strong>.
+Không cạnh tranh giá với chợ đầu mối và không cạnh tranh hàng chính hãng
+với hệ thống đại lý.</li>
+<li><strong>Thời điểm:</strong> Tết Đinh Mùi rơi vào
+<strong>06/02/2027</strong>. Từ giữa tháng 12 đến khoảng 20/01, tiệm sửa
+xe đông khách bảo dưỡng trước Tết và cần gom hàng. Đây là cửa sổ 6 tuần
+đầu tiên của kế hoạch.</li>
+</ol>
+<p><strong>Năm việc nên làm trong 7 ngày tới</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Việc</th>
+<th>Lý do</th>
+<th>Công sức</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Đổi nút “Zalo OA – Nhắn ngay” sang link
+<code>zalo.me/&lt;số hoặc OA&gt;</code>, kèm tin nhắn mẫu “Em là thợ ở
+…, cần báo giá …”</td>
+<td>Bỏ một bước. Thợ ghét điền form</td>
+<td>1 giờ</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Ghi tên doanh nghiệp, mã số thuế, địa chỉ kho đầy đủ, Google Maps ở
+chân trang và trang Liên hệ</td>
+<td>Cam kết VAT phải đi kèm pháp nhân</td>
+<td>1 giờ</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Sửa “hơn 1.000 sản phẩm” thành con số thật, hoặc đưa đủ danh mục lên
+web. Tạm thời ghi “91 mã Kava trên web, hơn 1.000 mã khác báo qua
+Zalo”</td>
+<td>Thợ kiểm tra thấy không khớp thì mất tin</td>
+<td>1 giờ</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Tách bát phốt thành 7 mã (DREAM, YAMAHA, NOUVO, LEAD, WIN, ATTILA,
+CUP). Đưa bộ hơi Đài Loan và bộ hơi Nhật lên web</td>
+<td>Hàng chủ lực phải tìm được</td>
+<td>1–2 ngày</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Ra combo <strong>“Tủ ca khó trước Tết”</strong> (bát phốt âm, má
+phanh đĩa các dòng tay ga, vòng bi 6201/6301, lá côn FCC), áp dụng mua
+10 tặng 1</td>
+<td>Tận dụng cao điểm trước Tết</td>
+<td>2 ngày</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="hiện-trạng-siphutung.com-đọc-ngày-08122026">2. Hiện trạng
+siphutung.com (đọc ngày 08/12/2026)</h2>
+<h3 id="mô-hình-kinh-doanh">2.1. Mô hình kinh doanh</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hạng mục</th>
+<th>Thực tế trên web</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thương hiệu</td>
+<td>Sỉ Phụ Tùng, phân phối hàng chủ lực <strong>KAVA /
+KAVA’S</strong></td>
+</tr>
+<tr class="even">
+<td>Khách hàng</td>
+<td>Thợ sửa xe, tiệm, garage, cửa hàng phụ tùng, đại lý. “Không dành cho
+người dùng cuối mua lẻ”</td>
+</tr>
+<tr class="odd">
+<td>Kho</td>
+<td>Khu đô thị Sài Đồng, Long Biên, Hà Nội. Thứ 2–7 làm việc 8:00–17:30,
+Chủ nhật 8:00–12:00</td>
+</tr>
+<tr class="even">
+<td>Giá</td>
+<td>Ẩn. “Đăng nhập để xem giá sỉ”: giá theo cấp khách, sản lượng và khu
+vực, nhân viên báo khi xác nhận đơn</td>
+</tr>
+<tr class="odd">
+<td>Ưu đãi</td>
+<td>Mua 10 tặng 1 cho toàn bộ hàng Kava. Thưởng doanh số theo tháng cho
+đại lý, điều kiện “do nhân viên thông báo”</td>
+</tr>
+<tr class="even">
+<td>Thanh toán</td>
+<td>COD cho đơn nhỏ. Đơn sỉ chuyển khoản sau khi xác nhận. Có cảnh báo
+lừa đảo chuyển khoản, đây là điểm tốt</td>
+</tr>
+<tr class="odd">
+<td>Vận chuyển</td>
+<td>Toàn quốc qua đơn vị vận chuyển và nhà xe. Phí báo trước</td>
+</tr>
+<tr class="even">
+<td>Đổi trả, bảo hành</td>
+<td>7 ngày khi sai mã, lỗi hoặc chưa lắp. Bảo hành “theo nhóm hàng”,
+<strong>không ghi thời hạn cụ thể</strong></td>
+</tr>
+<tr class="odd">
+<td>Kênh liên hệ</td>
+<td>Hotline 0366 180 698, email, Facebook (profile.php?id=…), form.
+<strong>Không có link Zalo thật</strong></td>
+</tr>
+<tr class="even">
+<td>Đo lường</td>
+<td>Meta Pixel, TikTok Pixel, Cloudflare Web Analytics</td>
+</tr>
+</tbody>
+</table>
+<h3 id="danh-mục-sản-phẩm-trên-web-91-mã">2.2. Danh mục sản phẩm trên
+web: 91 mã</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhóm (theo URL)</th>
+<th>Số mã</th>
+<th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Củ đề (CUDE)</td>
+<td>14</td>
+<td>Honda, Yamaha, SYM, Suzuki, Vespa</td>
+</tr>
+<tr class="even">
+<td>Má phanh đĩa (MPD)</td>
+<td>14</td>
+<td>Trước và sau: AB, EX, SH (3 đời), WS110, Wave RS, Lead, Jupiter,
+Attila, Winner</td>
+</tr>
+<tr class="odd">
+<td>Lá côn (LACON)</td>
+<td>13</td>
+<td>Phíp FCC và phíp thường. <strong>Trùng một mã</strong> (Exciter 135
+FCC xuất hiện 2 lần)</td>
+</tr>
+<tr class="even">
+<td>Tay biên (BIEN)</td>
+<td>8</td>
+<td>Bi đũa ST Nhật</td>
+</tr>
+<tr class="odd">
+<td>Vòng bi (VONGBI)</td>
+<td>7</td>
+<td>6201, 6301… có bản BS1 Nhật</td>
+</tr>
+<tr class="even">
+<td>Trục cam (TRUCCAM)</td>
+<td>7</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Côn sau xe ga (CONSAU)</td>
+<td>6</td>
+<td>Attila, Nouvo, PCX, SH125</td>
+</tr>
+<tr class="even">
+<td>Chuông côn, côn văng, thớt đề, than đề, IC…</td>
+<td>21</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Bát phốt</td>
+<td><strong>1</strong></td>
+<td>Trong khi bên trong mã có <strong>7 loại</strong>. Danh mục hiển thị
+“1 sản phẩm” trông rất mỏng</td>
+</tr>
+<tr class="even">
+<td>Bộ hơi (xi lanh)</td>
+<td><strong>0</strong></td>
+<td>Được gọi là hàng chủ lực ở trang Giới thiệu, trang Thương hiệu và
+bài viết</td>
+</tr>
+<tr class="odd">
+<td>NGK, Nissin, GS, YSS, DNA, Recto</td>
+<td><strong>0</strong></td>
+<td>Được nêu là “thương hiệu phân phối”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nhận xét [NĐ]:</strong> Thợ thường so lời hứa với thứ họ
+thấy. Khi trang ghi “hơn 1.000 sản phẩm” mà chỉ thấy 91 mã, và hàng “chủ
+lực” lại không có, thợ sẽ nghĩ “trang mới dựng, chưa có hàng thật”. Lời
+hứa nên khớp với danh mục: đưa đủ mã lên web, hoặc nói rõ phần còn lại
+báo qua Zalo.</p>
+<h3 id="nội-dung">2.3. Nội dung</h3>
+<ul>
+<li><strong>63 bài viết.</strong> Nhóm “Tra theo dòng xe” có 13 bài bảng
+tra mã, “Đồ máy, điện” có 17, “Phanh” có 11, “Cho chủ tiệm” có 7, “Bát
+phốt” có 7, “Vòng bi” có 7.</li>
+<li>Chất lượng tốt, đúng giọng thợ: “lắp nhầm má phanh đĩa những cặp xe
+hay nhầm”, “tên gọi phụ tùng miền Bắc, miền Nam”, “dán lại bố côn văng
+hay thay mới”.</li>
+<li><strong>Nhịp đăng:</strong> 3 bài vào tháng 7, 60 bài từ 03 đến
+08/10/2026, sau đó không có bài nào. Sitemap cập nhật lần cuối
+12/10/2026. Google ưu tiên trang cập nhật đều; đăng một loạt rồi dừng là
+tín hiệu yếu [NĐ].</li>
+<li>Bài viết có link sang trang sản phẩm (ví dụ bài bát phốt link sang
+KAVABP01), nhưng vì danh mục mỏng nên rất ít mã để link tới.</li>
+</ul>
+<h3 id="kỹ-thuật-và-trải-nghiệm">2.4. Kỹ thuật và trải nghiệm</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Điểm mạnh</th>
+<th>Cần sửa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HTML render sẵn trên server cho từng URL, nên Google đọc được dù là
+ứng dụng React</td>
+<td>Nút “Zalo OA – Nhắn ngay” và “Liên kết Zalo” đều trỏ về
+<code>/bao-gia-si</code></td>
+</tr>
+<tr class="even">
+<td>Schema <code>Product</code>, <code>FAQPage</code>,
+<code>Article</code>, <code>BreadcrumbList</code>,
+<code>AutoPartsStore</code>, <code>SearchAction</code></td>
+<td>Trong schema, <code>sameAs</code> chứa chuỗi “03661180698”: số điện
+thoại thừa một chữ số và không phải URL. Nên thay bằng link Facebook,
+Zalo OA, TikTok</td>
+</tr>
+<tr class="odd">
+<td>Thanh menu dưới trên điện thoại (Trang chủ, Danh mục, Tra cứu, Tài
+khoản)</td>
+<td>Bộ lọc “Dòng xe” có <strong>Vario</strong> nhưng không có mã Vario
+nào. Tìm nhanh có “Piaggio” nhưng chỉ có 2 củ đề Vespa</td>
+</tr>
+<tr class="even">
+<td>Bộ tra theo Hãng, Dòng xe, Danh mục, tra mã OEM/SKU</td>
+<td>Đường dẫn <code>/dang-ky</code> trả về 404. Kiểm tra lại luồng “Đăng
+ký tài khoản”</td>
+</tr>
+<tr class="odd">
+<td>Trang sản phẩm có bảng lắp theo xe, dấu hiệu cần thay, lưu ý lắp,
+mục “thợ hay thay kèm”</td>
+<td>Không có ảnh thực tế lô hàng hay bao bì, tem chống giả. Không có
+video lắp</td>
+</tr>
+<tr class="even">
+<td>Chính sách đầy đủ, có cảnh báo lừa đảo chuyển khoản</td>
+<td>Bảo hành không ghi thời hạn. Không có pháp nhân, mã số thuế</td>
+</tr>
+<tr class="odd">
+<td>Cloudflare CDN. Trang mất khoảng 1,3–3,5 giây để tải xong trên điện
+thoại giả lập (đo trong môi trường bị chặn bớt script bên thứ ba
+⚠️)</td>
+<td>Facebook là link dạng <code>profile.php?id=</code> (không có tên
+riêng). Nên đặt tên người dùng dễ nhớ</td>
+</tr>
+</tbody>
+</table>
+<h3 id="giá-ẩn-sau-đăng-nhập-giữ-hay-bỏ">2.5. Giá ẩn sau đăng nhập: giữ
+hay bỏ?</h3>
+<p>Giấu giá giúp bảo vệ giá sỉ khỏi người mua lẻ và đối thủ. Đổi lại,
+thợ lần đầu vào trang không có con số nào để so sánh, và bị buộc phải
+đăng ký trước khi biết có đáng mua không.</p>
+<p><strong>Đề xuất [NĐ]:</strong> vẫn giữ giá sỉ ẩn, nhưng thêm cho mỗi
+mã <strong>“giá lẻ đề xuất cho tiệm”</strong>, tức giá tiệm nên bán cho
+khách. Con số này cho thợ thấy biên lợi nhuận (“lấy về bán lãi bao
+nhiêu”) mà không lộ giá sỉ, và đây đúng là điều thợ quan tâm.</p>
+<hr />
+<h2 id="thị-trường-những-điểm-liên-quan-trực-tiếp-tới-kava">3. Thị
+trường: những điểm liên quan trực tiếp tới Kava</h2>
+<p>(Tóm tắt từ báo cáo bán lẻ nội địa ngày 07/12/2026, cộng thông tin
+mới tìm được.)</p>
+<h3 id="quy-mô-và-xu-hướng">3.1. Quy mô và xu hướng</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chỉ tiêu</th>
+<th>Giá trị</th>
+<th>Hàm ý cho Kava</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Xe máy lưu hành</td>
+<td>hơn 70 triệu (khoảng 50 triệu xe hoạt động thực [NĐ])</td>
+<td>Nền cầu rất lớn</td>
+</tr>
+<tr class="even">
+<td>Thị trường hậu mãi</td>
+<td>60–90 nghìn tỷ đồng/năm, phụ tùng hao mòn khoảng 40%</td>
+<td>Nhóm Kava (phanh, bi, côn, đề, biên) nằm trong 24–36 nghìn tỷ</td>
+</tr>
+<tr class="odd">
+<td>Số điểm sửa xe</td>
+<td>140.000–200.000 [NĐ]</td>
+<td>Chỉ cần 0,5% số tiệm là đã có 700–1.000 khách</td>
+</tr>
+<tr class="even">
+<td>Xe điện</td>
+<td>khoảng 28% doanh số mới 2026</td>
+<td>Đồ máy (côn, biên, cam, bộ hơi) giảm dần ở đô thị từ 2028</td>
+</tr>
+<tr class="odd">
+<td>Hà Nội vùng phát thải thấp</td>
+<td>Thí điểm đến 31/12/2027 trong Vành đai 1; cấm xe không đạt chuẩn
+trong Vành đai 1 từ 2028 ⚠️</td>
+<td>Không nên lấy nội thành Hà Nội làm thị trường chính cho đồ máy</td>
+</tr>
+<tr class="even">
+<td>Kiểm định khí thải xe máy</td>
+<td>Bắt đầu theo Thông tư 92; Hà Nội và TP.HCM có thể từ 1/7/2027
+⚠️</td>
+<td>Thêm cầu “bảo dưỡng trước kiểm định” trong 2027</td>
+</tr>
+<tr class="odd">
+<td>Siết hàng giả</td>
+<td>Quản lý thị trường thu giữ phụ tùng giả nhãn Honda, Yamaha ở Hà Nội,
+Cà Mau, Lào Cai, TP.HCM</td>
+<td>Hàng có thương hiệu, có hóa đơn được lợi</td>
+</tr>
+<tr class="even">
+<td>Tiệm phải chính thức hóa</td>
+<td>Hộ doanh thu trên 1 tỷ đồng/năm phải kê khai, dùng hóa đơn điện
+tử</td>
+<td>VAT và chứng từ trở thành <strong>lý do chọn nhà cung
+cấp</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kết luận [NĐ]:</strong> Kava nên tập trung vào <strong>tiệm ở
+tỉnh, ven đô và thị xã miền Bắc</strong>, nơi xe xăng còn chạy lâu. Nhóm
+phanh và vòng bi dùng được cho cả xe điện, nên là cầu nối khi tiệm
+chuyển dần sang sửa xe điện.</p>
+<h3 id="bản-đồ-cạnh-tranh">3.2. Bản đồ cạnh tranh</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Đối thủ</th>
+<th>Mô hình</th>
+<th>Mạnh</th>
+<th>Yếu, khe hở cho Kava</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Chợ đầu mối</strong> (chợ Trời Hà Nội, chợ Tân Thành TP.HCM)
+và các mối sỉ quen ở huyện</td>
+<td>Thợ đến tận nơi, hoặc gọi điện là mối quen giao</td>
+<td>Có hàng ngay trong ngày, quen biết, công nợ</td>
+<td>Chất lượng lẫn lộn, khó đổi trả, ít hóa đơn</td>
+</tr>
+<tr class="even">
+<td><strong>Đại lý hãng (HEAD, Yamaha 3S)</strong></td>
+<td>Phụ tùng chính hãng</td>
+<td>Uy tín</td>
+<td>Giá cao, chiết khấu cho thợ thấp</td>
+</tr>
+<tr class="odd">
+<td><strong>DOV Oriented</strong> (app và dov.vn)</td>
+<td>App B2B phụ tùng Honda chính hãng: tìm bằng AI, quét mã vạch, sơ đồ
+EPC, giá theo bậc, tồn kho thời gian thực</td>
+<td>Công nghệ, chiết khấu 20–25% so với giá lẻ tham chiếu (tự công
+bố)</td>
+<td>Tập trung vào hàng chính hãng, không giải “ca khó” bằng hàng bù dung
+sai</td>
+</tr>
+<tr class="even">
+<td><strong>Đại Lý Phụ Tùng</strong> (dailyphutung.com)</td>
+<td>Sỉ phụ tùng Honda chính hãng cho tiệm, có VAT</td>
+<td>Cùng thông điệp “sỉ cho tiệm, có VAT”</td>
+<td>Đối đầu trực tiếp về thông điệp. Kava cần khác biệt bằng
+<strong>thương hiệu riêng và ca khó</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Terasu / Daichi Group</strong> (TP.HCM)</td>
+<td>Thương hiệu phụ tùng riêng, phân phối độc quyền, bán qua hotline và
+Shopee</td>
+<td>Có thương hiệu, có cả bát phốt</td>
+<td>Mạnh ở miền Nam. Miền Bắc là sân của Kava</td>
+</tr>
+<tr class="even">
+<td><strong>MotoTech, Thiên Nhẫn</strong></td>
+<td>Nhà phân phối ủy quyền nhiều hãng (Bando, DID, Michelin…)</td>
+<td>Danh mục rộng</td>
+<td>Không nhắm vào đồ máy giá phổ thông</td>
+</tr>
+<tr class="odd">
+<td><strong>Shopee, TikTok Shop</strong></td>
+<td>Người bán lẻ phụ tùng, phụ kiện</td>
+<td>Tiện</td>
+<td>Giá lẻ, hàng trôi nổi, phí sàn khoảng 25%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Giá lẻ tham khảo để làm mốc</strong> (không phải giá sỉ): má
+phanh trước chính hãng khoảng 120.000–200.000 đ/bộ tùy xe; vòng bi 6301
+SKF hoặc NTN khoảng 35.000–65.000 đ/vòng ⚠️ (giá niêm yết trên web,
+không rõ ngày cập nhật).</p>
+<h3
+id="thợ-chọn-nguồn-hàng-thế-nào-giả-thuyết-cần-phỏng-vấn-kiểm-chứng-gđ">3.3.
+Thợ chọn nguồn hàng thế nào (giả thuyết, cần phỏng vấn kiểm chứng)
+[GĐ]</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tiêu chí</th>
+<th>Mức quan trọng</th>
+<th>Kava đang ở đâu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Đúng mã ngay lần đầu</strong> (sai mã thì mất công tháo lắp
+và mất khách)</td>
+<td>Rất cao</td>
+<td>Mạnh: kiểm mã trước khi xuất, có bảng tra</td>
+</tr>
+<tr class="even">
+<td><strong>Có hàng nhanh</strong> (xe khách nằm chờ ở tiệm)</td>
+<td>Rất cao</td>
+<td>Yếu với tỉnh xa: giao qua nhà xe mất 1–3 ngày. Cần khuyến khích tiệm
+<strong>giữ sẵn hàng</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Khách không quay lại phàn nàn</strong> (hàng bền)</td>
+<td>Cao</td>
+<td>Cần chứng cứ: video, đánh giá của thợ, bảo hành ghi rõ</td>
+</tr>
+<tr class="even">
+<td><strong>Biên lợi nhuận</strong></td>
+<td>Cao</td>
+<td>Mua 10 tặng 1 tương đương giảm khoảng 9%. Chưa có giá lẻ đề xuất để
+thợ thấy lãi</td>
+</tr>
+<tr class="odd">
+<td><strong>Quan hệ, tin người</strong></td>
+<td>Cao</td>
+<td>Cần người thật: Zalo cá nhân của sale, video của chủ</td>
+</tr>
+<tr class="even">
+<td><strong>Hóa đơn, chứng từ</strong></td>
+<td>Đang tăng</td>
+<td>Có hứa nhưng thiếu pháp nhân trên web</td>
+</tr>
+<tr class="odd">
+<td><strong>Công nợ</strong></td>
+<td>Trung bình đến cao với tiệm quen</td>
+<td>Chưa nói tới. Có thể dùng làm phần thưởng cho cấp đại lý</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="định-vị-và-chiến-lược">4. Định vị và chiến lược</h2>
+<h3 id="định-vị-hàng-kava-cho-ca-khó-của-thợ">4.1. Định vị: “Hàng Kava
+cho ca khó của thợ”</h3>
+<p>Thợ không cần thêm một nguồn hàng rẻ nữa. Họ cần <strong>mã giải
+quyết đúng bệnh</strong> mà hàng thường để lại: cổ lái mòn lắp chén
+thường vẫn kêu, xe số Yamaha hú nồi, Dream đề kêu rè rè, phanh đĩa rung
+giật.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Thông điệp</th>
+<th>Bằng chứng cần có</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“Ca khó có mã Kava”</td>
+<td>Video trước/sau: cổ lái rơ → lắp bát phốt âm → hết rơ</td>
+</tr>
+<tr class="even">
+<td>“Đúng mã ngay lần đầu”</td>
+<td>Bảng tra theo xe, dịch vụ “gửi ảnh món cũ, 5 phút báo mã”</td>
+</tr>
+<tr class="odd">
+<td>“Lấy 10 tặng 1, tiệm lãi thêm”</td>
+<td>Giá lẻ đề xuất và bảng tính lãi cho tiệm</td>
+</tr>
+<tr class="even">
+<td>“Có hóa đơn, có pháp nhân”</td>
+<td>Mã số thuế, tên công ty, mẫu hóa đơn</td>
+</tr>
+</tbody>
+</table>
+<h3 id="khách-hàng-mục-tiêu-theo-thứ-tự-ưu-tiên">4.2. Khách hàng mục
+tiêu, theo thứ tự ưu tiên</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Nhóm</th>
+<th>Mô tả</th>
+<th>Vì sao ưu tiên</th>
+<th>Cách tiếp cận</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A. Tiệm sửa xe ở tỉnh miền Bắc</strong></td>
+<td>1–3 thợ, ở huyện hoặc thị xã, Hà Nội ngoại thành, Bắc Ninh, Hưng
+Yên, Hải Dương, Thái Bình, Nam Định, Phú Thọ, Vĩnh Phúc…</td>
+<td>Xe xăng còn lâu, ít nguồn có thương hiệu, nhà xe giao trong ngày từ
+Hà Nội</td>
+<td>Quảng cáo FB/TikTok theo tỉnh, Zalo, gửi hàng mẫu</td>
+</tr>
+<tr class="even">
+<td><strong>B. Cửa hàng phụ tùng cấp 2</strong> (bán lại cho thợ trong
+huyện)</td>
+<td>Có kho, có mạng lưới thợ quen</td>
+<td>Một khách bằng 10–30 tiệm</td>
+<td>Sale gọi trực tiếp, chính sách đại lý vùng, tài liệu bán hàng</td>
+</tr>
+<tr class="odd">
+<td><strong>C. Thợ có kênh TikTok, YouTube</strong></td>
+<td>Thợ làm nội dung sửa xe</td>
+<td>Mỗi người tác động tới hàng nghìn thợ khác</td>
+<td>Gửi hàng, trả phí theo video hoặc theo mã giới thiệu</td>
+</tr>
+<tr class="even">
+<td>D. Tiệm nội đô Hà Nội</td>
+<td></td>
+<td>Gần kho, giao trong ngày</td>
+<td>Phục vụ, nhưng không đầu tư quảng cáo đồ máy cho nhóm này</td>
+</tr>
+</tbody>
+</table>
+<h3 id="danh-mục-nên-đẩy-mã-nào">4.3. Danh mục: nên đẩy mã nào</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Vai trò</th>
+<th>Nhóm mã</th>
+<th>Lý do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Mũi nhọn (tạo khác biệt)</strong></td>
+<td>Bát phốt âm bù dung sai, lá côn phíp FCC, bộ hơi Nhật phủ titan</td>
+<td>Có câu chuyện kỹ thuật, khó so giá trực tiếp</td>
+</tr>
+<tr class="even">
+<td><strong>Hàng kéo đơn (mua lặp lại)</strong></td>
+<td>Má phanh đĩa theo dòng tay ga, vòng bi 6201/6301</td>
+<td>Hao mòn đều, dùng cả cho xe điện</td>
+</tr>
+<tr class="odd">
+<td><strong>Hàng đủ bộ</strong></td>
+<td>Củ đề, tay biên, chuông côn, trục cam</td>
+<td>Tăng giá trị đơn khi tiệm làm máy</td>
+</tr>
+<tr class="even">
+<td><strong>Cần bổ sung [NĐ]</strong></td>
+<td>Má phanh đĩa và vòng bi cho xe điện phổ biến (VinFast, Yadea)</td>
+<td>Mở đường sang xe điện từ 2027–2028</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="kế-hoạch-hành-động-90-ngày-15122026-15032027">5. Kế hoạch hành
+động 90 ngày (15/12/2026 → 15/03/2027)</h2>
+<h3 id="giai-đoạn-1-sửa-nhà-và-đón-tết-1512-2001">Giai đoạn 1 · “Sửa nhà
+và đón Tết” (15/12 → 20/01)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tuần</th>
+<th>Việc</th>
+<th>Đầu ra</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Làm 5 việc ở mục 1: Zalo thật, pháp nhân, sửa con số, tách bát phốt,
+combo Tết. Sửa <code>sameAs</code>, bỏ Vario khỏi bộ lọc, kiểm tra luồng
+đăng ký (<code>/dang-ky</code> trả về 404)</td>
+<td>Web khớp lời hứa</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>Lập Zalo OA. Mỗi nhân viên sale có Zalo công việc riêng. Viết sẵn
+tin trả lời mẫu: chào, xin tên xe và đời xe, xin ảnh món cũ, báo mã, báo
+giá</td>
+<td>Phản hồi dưới 5 phút trong giờ làm</td>
+</tr>
+<tr class="odd">
+<td>1–2</td>
+<td>Đưa lên web bộ hơi (Đài Loan, Nhật) và các mã đang có trong kho mà
+chưa có trên web: ưu tiên 100 mã bán chạy nhất</td>
+<td>Khoảng 200 mã trên web</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Chạy chiến dịch “Tủ ca khó trước Tết”: combo 3 mức (khoảng 1, 3 và 5
+triệu đồng [GĐ]), mua 10 tặng 1, chốt giao trước 20/01</td>
+<td>Doanh thu mùa Tết</td>
+</tr>
+<tr class="odd">
+<td>2–5</td>
+<td>Quay 3 video/tuần (TikTok, FB Reels): mỗi video một ca khó, 30–60
+giây, thợ thật, xe thật. Kịch bản lấy từ 63 bài viết sẵn có</td>
+<td>15 video</td>
+</tr>
+<tr class="even">
+<td>2–5</td>
+<td>Quảng cáo nhắm theo tỉnh nhóm A (xem 5.3), mục tiêu tin nhắn Zalo
+hoặc Messenger</td>
+<td>Danh sách tiệm quan tâm</td>
+</tr>
+<tr class="odd">
+<td>3–5</td>
+<td>Gửi <strong>hàng mẫu</strong>: 1 bát phốt âm và 1 bộ má phanh cho 50
+tiệm đầu tiên có tương tác (chỉ thu phí ship)</td>
+<td>Tạo dùng thử</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lưu ý lịch:</strong> nhà xe và đơn vị vận chuyển thường quá
+tải từ khoảng 20 tháng Chạp (khoảng cuối tháng 1/2027). Nên báo hạn chốt
+đơn cho tỉnh xa <strong>trước 20/01</strong> [NĐ].</p>
+<h3
+id="giai-đoạn-2-sau-tết-biến-người-dùng-thử-thành-khách-quen-2101-1502">Giai
+đoạn 2 · “Sau Tết: biến người dùng thử thành khách quen” (21/01 →
+15/02)</h3>
+<ul>
+<li>Nghỉ Tết (khoảng 03–10/02): đặt trả lời tự động trên Zalo, nhận đơn
+mở hàng sau Tết.</li>
+<li>Gọi lại toàn bộ tiệm đã nhận hàng mẫu hoặc mua combo: hỏi cảm nhận,
+xin video hoặc ảnh, ghi vào sổ khách hàng.</li>
+<li>Ra <strong>chương trình thợ giới thiệu thợ</strong>: tiệm giới thiệu
+tiệm mới có đơn đầu thì cả hai được thêm hàng Kava [GĐ: giá trị tặng
+khoảng 3–5% đơn đầu].</li>
+<li>Chuẩn hóa <strong>cấp khách</strong> (thợ → tiệm → đại lý) với
+ngưỡng doanh số rõ ràng, công bố công khai trên trang Chính sách đại lý.
+Hiện tại trang ghi “do nhân viên thông báo”, thợ khó tin.</li>
+</ul>
+<h3 id="giai-đoạn-3-mở-rộng-kênh-1602-1503">Giai đoạn 3 · “Mở rộng kênh”
+(16/02 → 15/03)</h3>
+<ul>
+<li><strong>Đại lý cấp 2:</strong> chọn 10 cửa hàng phụ tùng ở 10 huyện
+hoặc thị xã. Đưa chính sách vùng (không bán trực tiếp cho tiệm trong
+huyện đó với giá thấp hơn đại lý), bộ ảnh và video để đăng bán, kệ hoặc
+tủ trưng bày Kava.</li>
+<li><strong>Thợ làm nội dung (KOC):</strong> 5–10 thợ có kênh TikTok từ
+10.000 đến 100.000 người theo dõi, trả theo video hoặc mã giới
+thiệu.</li>
+<li><strong>Nội dung SEO:</strong> quay lại nhịp <strong>2
+bài/tuần</strong>. Ưu tiên: “bảo dưỡng trước kiểm định khí thải xe máy
+2027”, bảng tra cho các dòng xe còn thiếu (Vision, Wave RSX, Winner,
+Vario, Sirius), “má phanh xe điện VinFast”.</li>
+<li><strong>Thử danh mục xe điện:</strong> 5–10 mã má phanh và vòng bi
+cho xe điện phổ biến.</li>
+</ul>
+<h3 id="quảng-cáo-cấu-trúc-gợi-ý">5.3. Quảng cáo: cấu trúc gợi ý</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lớp</th>
+<th>Đối tượng</th>
+<th>Nội dung</th>
+<th>Mục tiêu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lạnh</td>
+<td>Nam 22–50 tuổi, nhóm A theo tỉnh; sở thích: sửa xe máy, phụ tùng,
+Honda, Yamaha, xe số</td>
+<td>Video ca khó 30–60 giây</td>
+<td>Lượt xem 50%+ và tin nhắn</td>
+</tr>
+<tr class="even">
+<td>Ấm</td>
+<td>Người xem trên 50% video, người tương tác trang, khách truy cập web
+(Pixel)</td>
+<td>Combo, mua 10 tặng 1, hàng mẫu</td>
+<td>Tin nhắn Zalo hoặc Messenger</td>
+</tr>
+<tr class="odd">
+<td>Nóng</td>
+<td>Người đã nhắn tin, đã xem trang báo giá</td>
+<td>Bằng chứng: thợ khác nói gì, ảnh hóa đơn, kho thật</td>
+<td>Đơn đầu</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ngân sách thử nghiệm [GĐ]:</strong> 300.000–500.000 đ/ngày
+trong 4 tuần đầu, chia 60% lạnh, 25% ấm, 15% nóng. Sau 2 tuần, cắt quảng
+cáo có chi phí mỗi tin nhắn cao gấp đôi mức trung bình.</p>
+<h3 id="kpi-và-phễu-giả-định-thay-bằng-số-thật-sau-24-tuần-gđ">5.4. KPI
+và phễu (giả định, thay bằng số thật sau 2–4 tuần) [GĐ]</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bước</th>
+<th>Giả định</th>
+<th>90 ngày</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chi phí quảng cáo</td>
+<td>khoảng 400.000 đ/ngày × 90 ngày</td>
+<td>khoảng 36 triệu đồng</td>
+</tr>
+<tr class="even">
+<td>Chi phí mỗi tin nhắn từ thợ, tiệm</td>
+<td>25.000–50.000 đ</td>
+<td>khoảng 700–1.400 tin nhắn</td>
+</tr>
+<tr class="odd">
+<td>Tỷ lệ tin nhắn thành đơn đầu</td>
+<td>10–15%</td>
+<td>khoảng 70–200 tiệm mua lần đầu</td>
+</tr>
+<tr class="even">
+<td>Tỷ lệ mua lại trong 60 ngày</td>
+<td>40–50%</td>
+<td>khoảng 30–100 tiệm thường xuyên</td>
+</tr>
+<tr class="odd">
+<td>Giá trị đơn trung bình</td>
+<td>1,5–3 triệu đồng</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><strong>Chi phí có một tiệm mua lần đầu</strong></td>
+<td><strong>khoảng 180.000–500.000 đ</strong></td>
+<td>So với biên gộp của đơn đầu để quyết định tăng hay giảm ngân
+sách</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Chỉ số cần theo dõi hằng tuần:</strong> số tin nhắn mới, thời
+gian phản hồi, tỷ lệ báo mã đúng ngay lần đầu, số đơn đầu, số đơn lặp
+lại, giá trị đơn trung bình, số lần đổi trả vì sai mã.</p>
+<hr />
+<h2 id="tự-động-hóa-bằng-ai-tận-dụng-thế-mạnh-sẵn-có">6. Tự động hóa
+bằng AI (tận dụng thế mạnh sẵn có)</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Việc</th>
+<th>Cách làm</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Tra mã từ ảnh</strong></td>
+<td>Thợ gửi ảnh món cũ hoặc tem xe qua Zalo. AI đọc mã in trên vòng bi
+hoặc nhận diện hình dạng, đối chiếu bảng tra Kava, gợi ý 1–3 mã cho sale
+xác nhận</td>
+<td>Phản hồi trong 1–2 phút, ít sai mã</td>
+</tr>
+<tr class="even">
+<td><strong>Sinh nội dung từ dữ liệu sản phẩm</strong></td>
+<td>Từ phần “dấu hiệu cần thay”, “lưu ý lắp”, “thợ hay thay kèm” có sẵn
+trên web, tạo kịch bản video 30–60 giây và chú thích cho TikTok, FB</td>
+<td>3 video/tuần mà không mất thời gian viết</td>
+</tr>
+<tr class="odd">
+<td><strong>Nhắc mua lại</strong></td>
+<td>Ghi lịch sử đơn từng tiệm. Đến chu kỳ (má phanh và vòng bi khoảng
+3–6 tuần [GĐ]), gửi Zalo nhắc kèm combo</td>
+<td>Tăng mua lặp lại</td>
+</tr>
+<tr class="even">
+<td><strong>Chấm điểm khách tiềm năng</strong></td>
+<td>Phân loại tin nhắn: tiệm thật / người mua lẻ / đối thủ dò giá, theo
+nội dung và số món hỏi</td>
+<td>Sale tập trung vào khách thật</td>
+</tr>
+<tr class="odd">
+<td><strong>Bảng tra theo xe tự động</strong></td>
+<td>Từ danh mục mã, tự tạo trang “phụ tùng [dòng xe]: bảng tra mã” cho
+mỗi dòng xe</td>
+<td>Thêm trang SEO dài hạn</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="rủi-ro">7. Rủi ro</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rủi ro</th>
+<th>Khả năng</th>
+<th>Giảm thiểu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thương hiệu Kava gần như không có dấu vết trên tìm kiếm công khai,
+khó tạo niềm tin</td>
+<td>Cao</td>
+<td>Video kho thật, người thật, pháp nhân, đánh giá của thợ</td>
+</tr>
+<tr class="even">
+<td>Giao chậm ở tỉnh xa làm mất ca gấp</td>
+<td>Cao</td>
+<td>Khuyến khích tiệm giữ sẵn hàng (combo), đại lý cấp 2</td>
+</tr>
+<tr class="odd">
+<td>Đồ máy xe xăng giảm từ 2028 ở đô thị</td>
+<td>Chắc chắn, dần dần</td>
+<td>Tập trung tỉnh, mở thêm phanh và bi cho xe điện</td>
+</tr>
+<tr class="even">
+<td>Đối thủ chính hãng có app (DOV) kéo tiệm lớn</td>
+<td>Trung bình</td>
+<td>Không đối đầu hàng chính hãng; giữ khác biệt ở ca khó, giá, quan
+hệ</td>
+</tr>
+<tr class="odd">
+<td>Lỗi chất lượng một lô hàng làm mất uy tín nhanh trong cộng đồng
+thợ</td>
+<td>Thấp đến trung bình</td>
+<td>Bảo hành ghi rõ thời hạn, đổi nhanh, chủ động liên hệ</td>
+</tr>
+<tr class="even">
+<td>Quảng cáo cạnh tranh về giá với người bán lẻ, thu hút người mua
+lẻ</td>
+<td>Trung bình</td>
+<td>Lọc bằng câu hỏi “anh làm tiệm ở đâu”, nội dung kỹ thuật chuyên
+sâu</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="cần-số-liệu-nội-bộ-để-làm-sắc-kế-hoạch">8. Cần số liệu nội bộ để
+làm sắc kế hoạch</h2>
+<ol type="1">
+<li>Doanh số theo mã trong 6 tháng gần nhất (để chọn mũi nhọn và
+combo).</li>
+<li>Giá vốn, giá sỉ theo cấp (để tính combo và giá lẻ đề xuất).</li>
+<li>Danh sách khách hiện có: tỉnh, loại khách, tần suất mua.</li>
+<li>Chi phí quảng cáo, số tin nhắn và số đơn từ khi chạy Pixel.</li>
+<li>Tồn kho: các mã có sẵn nhưng chưa có trên web.</li>
+<li>Pháp nhân xuất hóa đơn, thời hạn bảo hành theo nhóm hàng.</li>
+</ol>
+<p>Có những số này, có thể thay các mục [GĐ] bằng số thật và lập dự báo
+doanh thu theo tháng.</p>
+<hr />
+<h2 id="nguồn">Nguồn</h2>
+<p><strong>Website Sỉ Phụ Tùng (đọc trực tiếp ngày 08/12/2026)</strong>
+- <a href="https://siphutung.com/">Trang chủ</a>, <a
+href="https://siphutung.com/gioi-thieu">Giới thiệu</a>, <a
+href="https://siphutung.com/thuong-hieu-phan-phoi">Thương hiệu phân
+phối</a>, <a href="https://siphutung.com/chinh-sach-dai-ly">Chính sách
+đại lý</a>, <a href="https://siphutung.com/bao-gia-si">Báo giá sỉ</a>,
+<a href="https://siphutung.com/san-pham">Sản phẩm</a>, <a
+href="https://siphutung.com/tin-tuc">Tin tức</a>, <a
+href="https://siphutung.com/sitemap.xml">Sitemap</a> - Trang sản phẩm
+mẫu: <a href="https://siphutung.com/san-pham/KAVABP01">KAVABP01</a>, <a
+href="https://siphutung.com/san-pham/KV-MPD-AB125-TR">KV-MPD-AB125-TR</a>,
+<a
+href="https://siphutung.com/san-pham/KV-VONGBI-6301">KV-VONGBI-6301</a>
+- Bài viết: <a
+href="https://siphutung.com/tin-tuc/nguon-si-phu-tung-xe-may-lay-o-dau">Nguồn
+sỉ phụ tùng xe máy cho thợ</a>, <a
+href="https://siphutung.com/tin-tuc/bo-hoi-kava-dai-loan-va-nhat-khac-nhau">Bộ
+hơi KAVA Đài Loan và Nhật</a></p>
+<p><strong>Đối thủ và kênh</strong> - <a href="https://dov.vn/">DOV
+Oriented — Phụ tùng xe máy chính hãng, đặt hàng B2B</a>, <a
+href="https://apps.apple.com/vn/app/dov-oriented-ph%E1%BB%A5-t%C3%B9ng-xe-m%C3%A1y/id6795449682?l=vi">DOV
+Oriented trên App Store</a>, <a
+href="https://phutunghondachinhhang.com/app-dov-oriented-phu-tung-xe-may-cong-cu-tra-cuu-dat-phu-tung-honda-chinh-hang-cho-dai-ly-cua-hang/">Bài
+giới thiệu app DOV</a> - <a href="https://dailyphutung.com/">Đại Lý Phụ
+Tùng</a> - <a
+href="https://terasu.vn/blogs/news/phu-tung-xe-may-gia-si-tphcm">Terasu
+— Phụ tùng xe máy giá sỉ TP.HCM</a>, <a
+href="https://terasu.vn/collections/bat-phot">Terasu — Bát phốt</a> - <a
+href="https://www.sapo.vn/blog/9-dia-chi-nhap-phu-tung-xe-may-gia-si-co-the-ban-chua-biet">Sapo
+— Địa chỉ nhập phụ tùng xe máy giá sỉ</a>, <a
+href="https://xekhachhaohuong.vn/nha-phan-phoi-phu-tung-xe-may/">10 địa
+chỉ nhập phụ tùng xe máy giá sỉ 2026</a> - <a
+href="https://imotor.com.vn/">iMotor — phần mềm quản lý tiệm sửa xe</a>,
+<a
+href="https://apps.apple.com/vn/app/xmotor-ph%E1%BB%A5-t%C3%B9ng-xe-m%C3%A1y/id6473135380">Xmotor</a>
+- <a
+href="https://www.toplist.vn/top-list/dia-chi-ban-phu-tung-xe-may-tot-va-re-nhat-ha-noi-13479.htm">Toplist
+— Địa chỉ bán phụ tùng xe máy ở Hà Nội</a>, <a
+href="https://www.sggp.org.vn/pho-phu-tung-xe-may-post238752.html">SGGP
+— Phố phụ tùng xe máy</a>, <a
+href="https://diendandoanhnghiep.vn/nhuc-nhoi-van-nan-phu-tung-xe-may-gia-10156609.html">Diễn
+đàn Doanh nghiệp — Vấn nạn phụ tùng xe máy giả</a></p>
+<p><strong>Giá tham khảo</strong> - <a
+href="https://dienmaylucky.vn/thay-ma-phanh-het-bao-nhieu/">Bảng giá
+thay má phanh xe máy 2026</a>, <a
+href="https://saoviet-ltd.com/vong-bi-skf-6301.html">Vòng bi SKF 6301 —
+Sao Việt</a>, <a href="https://vongbikav.vn/vong-bi-ntn/">Vòng bi
+NTN</a></p>
+<p><strong>Số liệu thị trường:</strong> xem phần Nguồn của báo cáo
+<code>ban-le-noi-dia-xe-may-da-giay-thoi-trang-creator-2027-2028</code>
+trong cùng thư mục (Cục Đăng kiểm, VAMM, Bộ Công Thương, quản lý thị
+trường, VnEconomy…).</p>
+</body>
+</html>
