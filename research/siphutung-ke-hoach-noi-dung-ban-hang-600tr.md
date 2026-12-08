@@ -4,7 +4,8 @@
 
 > **Ngày lập:** 08/12/2026 · Dành cho founder Sỉ Phụ Tùng. Đi kèm báo cáo "Nghiên cứu thị trường và Kế hoạch hành động 2027" cùng thư mục.
 > **Kèm theo:** `siphutung-lich-noi-dung-4-tuan.csv` (lịch 4 tuần, mở bằng Excel hoặc Google Sheets).
-> **Quy ước:** [GĐ] là giả định, cần thay bằng số thật của công ty sau 2–4 tuần chạy. Chưa có số liệu doanh thu hiện tại, nên lộ trình ở mục 9 tính theo số tiệm đang mua, không tính theo % tăng trưởng.
+> **Cập nhật 08/12/2026:** thêm mục 6 "Phễu chính: Facebook Ads, ngân sách 15% doanh thu" theo thông tin của founder.
+> **Quy ước:** [GĐ] là giả định, cần thay bằng số thật của công ty sau 2–4 tuần chạy. Chưa có số liệu doanh thu hiện tại, nên lộ trình ở mục 10 tính theo số tiệm đang mua, không tính theo % tăng trưởng.
 
 ---
 
@@ -15,7 +16,7 @@
 3. **Sáu trụ cột:** Ca khó (35%), Bằng chứng (20%), Tra mã nhanh (15%), Ưu đãi (15%), Chủ tiệm làm ăn (10%), Livestream tra mã (1 buổi/tuần).
 4. **Nhịp đăng:** 7 video ngắn/tuần (TikTok và Facebook Reels, đăng lại sang YouTube Shorts), 1 livestream/tuần, 2 tin Zalo OA/tuần, 2 bài web/tuần.
 5. **Sản xuất:** quay 1 buổi/tuần được 8–10 video. Người dẫn là **thợ thật**, không phải người mẫu. Dùng hệ thống AI Auto Edit sẵn có để dựng.
-6. **Ngân sách khi đạt mục tiêu [GĐ]:** khoảng 35–50 triệu/tháng (quảng cáo 20–30, sản xuất và KOC 15–20), tức 6–8% doanh thu.
+6. **Facebook Ads là phễu chính, ngân sách 15% doanh thu** (khoảng 90 triệu/tháng khi đạt 600 triệu). Tiền này dùng để trả nổi giá cho **tin nhắn đúng khách**, không để mua tin nhắn rẻ. Cần 20–30 creative mới/tháng và phải gửi kết quả đơn ngược về Meta để tối ưu (mục 6). Sản xuất nội dung và KOC khoảng 15–20 triệu/tháng tính riêng.
 7. **Điều kiện tiên quyết:** sửa nút Zalo, ghi pháp nhân và mã số thuế, đưa đủ mã lên web (xem báo cáo trước). Nội dung tốt mà dẫn về trang thiếu hàng thì vẫn mất đơn.
 
 ---
@@ -47,14 +48,14 @@
 
 | Nguồn trò chuyện | Mỗi tháng [GĐ] | Ghi chú |
 |---|---|---|
-| Video ngắn có chạy quảng cáo | khoảng 300 | Chi phí 25.000–50.000 đ/tin nhắn → 8–15 triệu |
-| Video ngắn không chạy quảng cáo, kênh tự nhiên | khoảng 80 | Tăng dần khi kênh lớn |
-| Livestream tra mã | khoảng 60 | 4 buổi × khoảng 15 người hỏi |
-| Website (Google) | khoảng 60 | Từ bảng tra mã, trang sản phẩm |
-| Thợ giới thiệu thợ, KOC | khoảng 50 | |
+| Facebook Ads (phễu chính) | khoảng 380 | Ngân sách 15% doanh thu; trần chi phí/tin nhắn đúng khách xem mục 6.1 |
+| Video ngắn không chạy quảng cáo (TikTok, Reels tự nhiên) | khoảng 50 | Tăng dần khi kênh lớn |
+| Livestream tra mã | khoảng 40 | 4 buổi × khoảng 10 người hỏi |
+| Website (Google) | khoảng 40 | Từ bảng tra mã, trang sản phẩm |
+| Thợ giới thiệu thợ, KOC | khoảng 40 | |
 | **Tổng** | **khoảng 550** | |
 
-**Kết luận:** quảng cáo chỉ nên chiếm khoảng một nửa. Nửa còn lại phải đến từ kênh tự nhiên, livestream, website và giới thiệu, nếu không chi phí sẽ tăng nhanh khi mở rộng.
+**Kết luận:** Facebook Ads mang về khoảng 70% số cuộc trò chuyện. Khoảng 30% còn lại (kênh tự nhiên, livestream, website, giới thiệu) là phần đệm giữ CAC thấp và giảm rủi ro khi tài khoản quảng cáo gặp sự cố.
 
 ---
 
@@ -96,7 +97,7 @@
 | Kênh | Vai trò trong bán hàng | Nhịp/tuần | Chỉ số chính |
 |---|---|---|---|
 | **TikTok** | Kênh chính để thợ mới biết đến; livestream | 7 video + 1 live | Tin nhắn/video, lượt xem hết 50% |
-| **Facebook Reels + Fanpage** | Chạy quảng cáo nhắm theo tỉnh; Messenger | 7 video (đăng lại) + 2 bài ảnh | Chi phí/tin nhắn |
+| **Facebook Ads + Reels + Fanpage** | **Phễu chính:** quảng cáo tin nhắn và lead form nhắm theo tỉnh (mục 6) | 7 video + 15–20 biến thể quảng cáo | Chi phí/tin nhắn đúng khách, CAC |
 | **YouTube Shorts** | Đăng lại, tìm kiếm lâu dài | 7 (đăng lại) | Lượt xem tự nhiên |
 | **Zalo OA** | Nuôi khách đã nhắn và đã mua; nhắc mua lại | 2 tin | Tỷ lệ mua lại |
 | **Nhóm Zalo "Hội thợ Kava"** | Cộng đồng thợ đã mua: hỏi ca khó, ưu đãi riêng | Mỗi ngày 1 tương tác | Số thành viên, số đơn từ nhóm |
@@ -119,7 +120,101 @@
 
 ---
 
-## 6. Lịch theo tháng: chủ đề và mã đẩy
+## 6. Phễu chính: Facebook Ads, ngân sách 15% doanh thu
+
+> Cập nhật 08/12/2026 theo thông tin của founder: Facebook Ads là phễu chính, chi phí quảng cáo bằng 15% doanh thu.
+
+### 6.1. 15% doanh thu mua được bao nhiêu khách
+
+Khi đạt 600 triệu, 15% là **90 triệu/tháng**, gấp khoảng 3–4 lần mức giả định ở bản đầu. Số tiền này không nên dùng để mua thêm tin nhắn rẻ. Nên dùng nó để **trả nổi giá cho tin nhắn đúng khách** (thợ, chủ tiệm thật), vì tệp thợ hẹp và đắt hơn tệp người mua lẻ.
+
+| Tháng | Doanh thu mục tiêu | Ngân sách ads (15%) | Phần cho khách mới (75%) | Tiệm mua lần đầu cần có | **Trần chi phí/khách mới (CAC)** | **Trần chi phí/tin nhắn đúng khách** (CAC × 12%) |
+|---|---|---|---|---|---|---|
+| 12/2026 | khoảng 120 triệu | 18 triệu | 13,5 triệu | 40 | khoảng 340.000 đ | khoảng 40.000 đ |
+| 1/2027 | khoảng 200 triệu | 30 triệu | 22,5 triệu | 45 | khoảng 500.000 đ | khoảng 60.000 đ |
+| 2/2027 | khoảng 245 triệu | 37 triệu | 27,5 triệu | 30 (tháng Tết) | khoảng 900.000 đ | khoảng 110.000 đ |
+| 3/2027 | khoảng 355 triệu | 53 triệu | 40 triệu | 65 | khoảng 610.000 đ | khoảng 75.000 đ |
+| 4/2027 | khoảng 490 triệu | 74 triệu | 55 triệu | 65 | khoảng 850.000 đ | khoảng 100.000 đ |
+| 5/2027 | khoảng 600 triệu | 90 triệu | 67,5 triệu | 60 | khoảng 1,1 triệu đ | khoảng 135.000 đ |
+
+**Đọc bảng [GĐ]:**
+
+- Các tháng đầu ngân sách nhỏ nên trần chi phí thấp, khoảng 40.000–60.000 đ mỗi tin nhắn đúng khách. Đây là giai đoạn phải chọn creative thật kỹ.
+- Từ tháng 3, khách cũ mua lại chiếm phần lớn doanh thu, nên cùng 15% có thể trả tới 100.000–135.000 đ cho một tin nhắn đúng khách. Lúc này có thể mở rộng sang tỉnh xa và nhóm đối tượng rộng hơn.
+- **Nếu tin nhắn thực tế rẻ hơn trần nhiều**, ví dụ 30.000 đ khi trần là 100.000 đ, thì tăng chi để lớn nhanh hơn, miễn là tỷ lệ chốt đơn và tỷ lệ mua lại vẫn giữ.
+
+### 6.2. Cảnh báo về lợi nhuận: cần biết biên lãi gộp
+
+Doanh thu sỉ phụ tùng thường có biên lãi gộp khoảng 20–35% [GĐ]. "Mua 10 tặng 1" lấy đi thêm khoảng 9% giá trị hàng. Ví dụ, biên gộp 30% trừ khoảng 9% khuyến mãi còn khoảng 21%. Trừ tiếp 15% quảng cáo thì chỉ **còn khoảng 6%** để trả lương, kho và ship. Ở mức đó công ty lỗ.
+
+**Đề xuất:**
+
+1. Ngoài tỷ lệ "ads/doanh thu", theo dõi thêm **"ads/lợi nhuận gộp" ≤ 50%** và **thời gian hoàn vốn mỗi khách mới ≤ 3 tháng**. Ví dụ, một tiệm mua 2,4 triệu/tháng với biên gộp 25% đem lại 600.000 đ lãi gộp/tháng. Với CAC 1,1 triệu, khoảng 2 tháng là hoàn vốn.
+2. **Không dùng tiền quảng cáo để mua lại khách cũ.** Loại khách đã mua khỏi chiến dịch tìm khách mới. Giữ khách cũ bằng Zalo OA và nhóm Zalo (gần như không tốn tiền). Chỉ dành khoảng 10% ngân sách cho quảng cáo tới khách cũ khi có combo mới.
+3. Nếu biên gộp thấp hơn 30%, nên đổi "mua 10 tặng 1" thành **tặng hàng khác** (ví dụ mua 10 bát phốt tặng 1 bộ than đề), vì món tặng có giá vốn thấp hơn.
+
+### 6.3. Cấu trúc chiến dịch (khi đạt khoảng 90 triệu/tháng)
+
+| Chiến dịch | Tỷ trọng | Mục tiêu tối ưu trên Meta | Đối tượng | Nội dung |
+|---|---|---|---|---|
+| **A. Tìm khách mới qua tin nhắn** | 45% | Tin nhắn Messenger (Click-to-Messenger) | Nam 22–55 tuổi, các tỉnh nhóm A; một nhóm quảng cáo nhắm rộng (Advantage+) và một nhóm theo sở thích sửa xe, phụ tùng | Video ca khó (P1), tra mã (P2) |
+| **B. Tìm khách mới qua form** | 20% | Lead form loại "ý định cao", có câu hỏi lọc | Như A | Video combo, hàng mẫu (P4) |
+| **C. Bám đuổi** | 15% | Tin nhắn | Người xem trên 50% video, người tương tác trang, khách truy cập web 30 ngày; **loại khách đã mua** | Bằng chứng (P3), combo (P4) |
+| **D. Tuyển đại lý** | 10% | Lead form | Nam 28–55 tuổi, tỉnh nhóm A, nhắm chủ cửa hàng phụ tùng | P5: lãi, chính sách vùng, kho thật |
+| **E. Khách cũ** | 10% | Tin nhắn | Danh sách số điện thoại khách đã mua | Combo mới, mã mới |
+
+**Giai đoạn 18–30 triệu/tháng (tháng 12–1):** chỉ chạy A và C (khoảng 80/20). Thêm B và D khi ngân sách vượt khoảng 40 triệu.
+
+**Zalo và Facebook:** quảng cáo Meta không đưa người xem thẳng sang Zalo. Cách làm:
+
+- Nhận tin nhắn ở Messenger, trả lời tự động bằng 2 câu hỏi lọc. Sale xin số điện thoại, rồi kết bạn Zalo để chăm sóc tiếp.
+- Với lead form, sale gọi lại hoặc kết bạn Zalo **trong vòng 15 phút**.
+
+### 6.4. Lọc đúng khách (quan trọng nhất với B2B)
+
+Facebook tự tìm người nhắn tin rẻ nhất, thường là người đi xe mua lẻ. Có 4 lớp lọc:
+
+1. **Nói rõ trong quảng cáo:** câu đầu video hoặc dòng đầu chú thích ghi *"Chỉ bán sỉ cho thợ, tiệm, cửa hàng phụ tùng"*.
+2. **Câu hỏi trong form hoặc tin trả lời tự động:** "Anh là: Thợ / Chủ tiệm sửa xe / Cửa hàng phụ tùng / Người đi xe"; "Tiệm ở tỉnh nào?"; "Tháng anh lấy khoảng bao nhiêu tiền phụ tùng?".
+3. **Sale đánh dấu từng khách** trong bảng hoặc phần mềm quản lý khách (CRM): *đúng khách / mua lẻ / đối thủ / rác*.
+4. **Gửi kết quả ngược về Meta** qua Conversions API (sự kiện offline): đánh dấu "QualifiedLead" khi đúng khách và "Purchase" kèm giá trị khi có đơn. Sau đó tối ưu chiến dịch theo **Purchase hoặc QualifiedLead**, không theo tin nhắn thô. Bước này cần khoảng 50 sự kiện/tuần mỗi chiến dịch, nên làm từ tháng 2–3 khi đã đủ dữ liệu.
+
+### 6.5. Số lượng creative cần có
+
+Mỗi 3–5 triệu tiền chạy cần khoảng 1 creative mới [GĐ], nên ở mức 90 triệu/tháng cần **20–30 creative mới mỗi tháng**.
+
+- 1 buổi quay/tuần cho 8–10 video. Mỗi video làm **3 câu mở khác nhau** (dựng bằng Auto Edit), được 24–30 biến thể/tuần. Lượng này đủ để thử.
+- Mỗi tuần chọn 3–5 creative ra đơn tốt nhất để đưa vào chiến dịch chính. Phần còn lại đăng tự nhiên.
+- **Creative thường thắng với thợ [GĐ]:** thợ thật nói giọng địa phương; cận cảnh tay thợ và chi tiết hỏng; chữ trên màn hình ghi rõ tên xe; không nhạc ồn, không người mẫu.
+
+### 6.6. Chỉ số và quy tắc tăng, cắt
+
+| Chỉ số | Cách tính | Ngưỡng [GĐ] |
+|---|---|---|
+| Chi phí/tin nhắn | Chi phí ÷ số tin nhắn | Tham khảo, không dùng để ra quyết định |
+| **Chi phí/tin nhắn đúng khách** | Chi phí ÷ số tin nhắn được sale đánh dấu "đúng khách" | ≤ trần trong bảng 6.1 |
+| Tỷ lệ đúng khách | Đúng khách ÷ tổng tin nhắn | ≥ 50%. Nếu thấp hơn thì sửa lọc ở 6.4 |
+| **CAC** | Chi phí khách mới ÷ số tiệm mua lần đầu | ≤ trần trong bảng 6.1 |
+| Doanh thu 30 ngày/chi phí (theo chiến dịch) | Doanh thu đơn đầu và đơn lặp trong 30 ngày ÷ chi phí | ≥ 3 lần (≈ 33% chi phí); cả công ty ≥ 6,7 lần (≈ 15%) |
+| Tần suất hiển thị | Lượt hiển thị ÷ số người tiếp cận (7 ngày) | > 3,5 là tệp bắt đầu bão hòa: mở thêm tỉnh, thêm creative |
+
+**Quy tắc:**
+
+- **Tắt** một quảng cáo khi đã tiêu bằng 2 lần trần chi phí/tin nhắn đúng khách mà chưa có tin nhắn đúng khách nào.
+- **Tăng** ngân sách khoảng 20% mỗi 3 ngày khi chi phí/tin nhắn đúng khách dưới trần và tỷ lệ đúng khách từ 50% trở lên.
+- **Cuối tuần:** đối chiếu với đơn thật trong bảng sale, không tin hoàn toàn số liệu trong Ads Manager.
+
+### 6.7. Rủi ro riêng của phễu Facebook
+
+| Rủi ro | Giảm thiểu |
+|---|---|
+| Tệp thợ ở miền Bắc hẹp, chạy 90 triệu/tháng dễ bão hòa | Mở dần sang miền Trung và miền Nam bằng nhà xe; tăng nhóm đại lý; tăng nguồn tự nhiên (TikTok, website, giới thiệu) |
+| Tài khoản quảng cáo hoặc trang bị khóa | Có 2 Business Manager, 2 tài khoản quảng cáo dự phòng; trang có lịch sử tốt; tránh từ ngữ "cam kết 100%", "rẻ nhất" |
+| Phụ thuộc vào một kênh | Giữ mục tiêu khoảng 30–40% khách mới đến từ nguồn không trả tiền vào tháng 5/2027 |
+
+---
+
+## 7. Lịch theo tháng: chủ đề và mã đẩy
 
 | Tháng | Chủ đề | Mã đẩy | Lý do |
 |---|---|---|---|
@@ -132,7 +227,7 @@
 
 ---
 
-## 7. Lịch 4 tuần đầu (14/12/2026 → 10/01/2027)
+## 8. Lịch 4 tuần đầu (14/12/2026 → 10/01/2027)
 
 Chi tiết từng ngày có trong `siphutung-lich-noi-dung-4-tuan.csv`. Dưới đây là phần tóm tắt.
 
@@ -186,9 +281,9 @@ Chi tiết từng ngày có trong `siphutung-lich-noi-dung-4-tuan.csv`. Dưới 
 
 ---
 
-## 8. Công thức kịch bản và mẫu sẵn
+## 9. Công thức kịch bản và mẫu sẵn
 
-### 8.1. Video ca khó (45 giây)
+### 9.1. Video ca khó (45 giây)
 
 | Giây | Phần | Nội dung |
 |---|---|---|
@@ -199,6 +294,7 @@ Chi tiết từng ngày có trong `siphutung-lich-noi-dung-4-tuan.csv`. Dưới 
 | 40–45 | **Kêu gọi** | *"Anh em làm tiệm nhắn Zalo **CK51** + tên xe, bên em báo mã và giá sỉ. Hàng Kava mua 10 tặng 1."* |
 
 **10 câu mở mẫu:**
+
 1. "Thay [món] mới mà vẫn [triệu chứng]? Lỗi không nằm ở [món]."
 2. "Ca này 10 thợ thì 7 người thay nhầm món."
 3. "3 bộ [món] này nhìn giống hệt nhau, lắp nhầm là khách quay lại."
@@ -210,14 +306,14 @@ Chi tiết từng ngày có trong `siphutung-lich-noi-dung-4-tuan.csv`. Dưới 
 9. "Đơn đi [tỉnh] sáng nay: kiểm mã thế nào trước khi gửi."
 10. "Anh [tên], thợ ở [huyện]: lắp thử [món] Kava, đây là kết quả."
 
-### 8.2. Chú thích và bình luận ghim
+### 9.2. Chú thích và bình luận ghim
 
 > [Triệu chứng] → [nguyên nhân ngắn] → [mã Kava].
 > Dành cho thợ, tiệm, cửa hàng phụ tùng. Giá sỉ theo cấp, hàng Kava mua 10 tặng 1, giao toàn quốc, có hóa đơn VAT.
 > 👉 Nhắn Zalo 0366 180 698 · gõ **[mã nguồn] + tên xe**
 > #suaxemay #thosuaxe #phutungxemay #[dòngxe]
 
-### 8.3. Mẫu tin nhắn Zalo
+### 9.3. Mẫu tin nhắn Zalo
 
 | Tình huống | Mẫu |
 |---|---|
@@ -227,14 +323,14 @@ Chi tiết từng ngày có trong `siphutung-lich-noi-dung-4-tuan.csv`. Dưới 
 | Sau khi giao 7 ngày | "Anh lắp [SKU] cho khách ổn không ạ? Nếu được anh chụp em 1 ảnh xe, em tặng anh thêm 1 [món] đơn sau." |
 | Nhắc mua lại (3–6 tuần [GĐ]) | "Anh ơi, lần trước anh lấy [SKU] × [số lượng]. Tuần này bên em có [ưu đãi], anh cần bổ sung kho không ạ?" |
 
-### 8.4. Zalo OA: 2 tin mỗi tuần
+### 9.4. Zalo OA: 2 tin mỗi tuần
 
 - **Thứ 3 · Bảng tra của tuần:** 1 ảnh bảng tra mã theo dòng xe (ví dụ má phanh tay ga). Thợ hay lưu lại.
 - **Thứ 6 · Ưu đãi cuối tuần:** 1 combo, hạn chót, nút nhắn tin.
 
 ---
 
-## 9. Lộ trình 6 tháng (mốc theo số khách, không theo % tăng trưởng) [GĐ]
+## 10. Lộ trình 6 tháng (mốc theo số khách, không theo % tăng trưởng) [GĐ]
 
 | Tháng | Tiệm mua đều | Đại lý | Doanh thu dự kiến | Việc trọng tâm về nội dung |
 |---|---|---|---|---|
@@ -249,7 +345,7 @@ Nếu doanh thu hiện tại đã cao hơn mốc tháng 12, cứ dịch cả b�
 
 ---
 
-## 10. Sản xuất và đội ngũ
+## 11. Sản xuất và đội ngũ
 
 | Vai trò | Người | Thời gian | Ghi chú |
 |---|---|---|---|
@@ -260,14 +356,15 @@ Nếu doanh thu hiện tại đã cao hơn mốc tháng 12, cứ dịch cả b�
 | Quảng cáo, số liệu | Founder | 3–4 giờ/tuần | |
 
 **Dùng AI để giảm công:**
-- Từ dữ liệu sản phẩm, sinh 10 kịch bản/tuần theo công thức ở 8.1.
+
+- Từ dữ liệu sản phẩm, sinh 10 kịch bản/tuần theo công thức ở 9.1.
 - Auto Edit: cắt câu mở, thêm phụ đề, thêm chú thích tên mã trên màn hình, xuất 3 khổ (TikTok, Reels, Shorts).
 - Tóm tắt câu hỏi trong livestream và tin nhắn, chọn ra chủ đề video tuần sau.
 - Nhắc mua lại tự động dựa trên lịch sử đơn.
 
 ---
 
-## 11. Đo lường hằng tuần
+## 12. Đo lường hằng tuần
 
 | Chỉ số | Mục tiêu khi đạt 600 triệu [GĐ] | Nếu không đạt |
 |---|---|---|
@@ -275,14 +372,14 @@ Nếu doanh thu hiện tại đã cao hơn mốc tháng 12, cứ dịch cả b�
 | Tỷ lệ trò chuyện thành đơn đầu | 12% trở lên | Xem lại tốc độ trả lời, câu báo giá, combo |
 | Thời gian trả lời đầu tiên | dưới 5 phút | Thêm sale, dùng trả lời tự động |
 | Đơn từ khách cũ / tổng đơn | 60% trở lên | Tăng tin Zalo OA, chương trình mua lại |
-| Chi phí quảng cáo/tin nhắn | 25.000–50.000 đ | Đổi câu mở, đổi tỉnh nhắm |
+| Chi phí/tin nhắn đúng khách, CAC | ≤ trần trong mục 6.1 | Đổi câu mở, siết lọc, đổi tỉnh nhắm |
 | Đơn theo mã nguồn | Mỗi video có số đơn | Ngừng dạng nội dung không ra đơn sau 3 tuần |
 
 **Quy tắc cắt và tăng:** sau 3 tuần, xếp video theo số đơn (không theo lượt xem). Nhóm 20% tốt nhất thì quay thêm biến thể và tăng quảng cáo. Nhóm 30% kém nhất thì bỏ định dạng đó.
 
 ---
 
-## 12. Cần làm trước khi bắt đầu (từ báo cáo trước)
+## 13. Cần làm trước khi bắt đầu (từ báo cáo trước)
 
 1. Nút Zalo dẫn thẳng tới Zalo (hiện đang dẫn về form).
 2. Ghi tên công ty, mã số thuế, địa chỉ kho ở chân trang.
@@ -291,7 +388,7 @@ Nếu doanh thu hiện tại đã cao hơn mốc tháng 12, cứ dịch cả b�
 5. Lập Zalo OA và nhóm "Hội thợ Kava".
 6. Chuẩn bị 50 bộ hàng mẫu (bát phốt âm và má phanh) cho đợt đầu.
 
-## 13. Cần số liệu từ founder để làm sắc kế hoạch
+## 14. Cần số liệu từ founder để làm sắc kế hoạch
 
 - Doanh thu 3 tháng gần nhất, số khách đang mua, giá trị đơn trung bình.
 - Biên gộp theo nhóm hàng, để tính ngân sách quảng cáo tối đa cho mỗi khách mới.
